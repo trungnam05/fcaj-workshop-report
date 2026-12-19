@@ -13,16 +13,15 @@ pre: " <b> 1.6. </b> "
 
 ### Tasks for the Week
 
-<table class="study-week">
-<thead><tr><th scope="col">Day</th><th scope="col">Task</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Reference</th></tr></thead>
-<tbody>
-<tr><td rowspan="5">Mon–Fri</td><td>Review how an application on Fargate accesses RDS credentials.</td><td rowspan="5">2 Nov 2026</td><td rowspan="5">6 Nov 2026</td><td><a href="https://000096.awsfcaj.com/">Secrets Manager</a></td></tr>
-<tr><td>Study how KMS keys protect objects stored in S3.</td><td><a href="https://000033.awsfcaj.com/">AWS KMS</a></td></tr>
-<tr><td>Review application sign-in with Cognito.</td><td><a href="https://000141.awsfcaj.com/">Amazon Cognito</a></td></tr>
-<tr><td>Review how to push an image to ECR, define a task and create an ECS service.</td><td><a href="https://000016.awsfcaj.com/">Amazon ECS</a></td></tr>
-<tr><td>Identify the stages that update the application after a code change.</td><td><a href="https://000017.awsfcaj.com/">CI/CD for ECS</a></td></tr>
-</tbody>
-</table>
+| Day | Task | Start date | Completion date | Reference |
+| --- | --- | --- | --- | --- |
+| Mon | Review how an application on Fargate accesses RDS credentials. | 2 Nov 2026 | 2 Nov 2026 | [Secrets Manager](https://000096.awsfcaj.com/) |
+| Tue | Study how KMS keys protect objects stored in S3. | 3 Nov 2026 | 3 Nov 2026 | [AWS KMS](https://000033.awsfcaj.com/) |
+| Wed | Review application sign-in with Cognito. | 4 Nov 2026 | 4 Nov 2026 | [Amazon Cognito](https://000141.awsfcaj.com/) |
+| Thu | Review how to push an image to ECR, define a task and create an ECS service. | 5 Nov 2026 | 5 Nov 2026 | [Amazon ECS](https://000016.awsfcaj.com/) |
+| Fri | Identify the stages that update the application after a code change. | 6 Nov 2026 | 6 Nov 2026 | [CI/CD for ECS](https://000017.awsfcaj.com/) |
+
+*The daily dates are estimates based on the weekly study schedule.*
 
 ### Week 6 Results
 

@@ -15,10 +15,8 @@ pre: " <b> 1.11. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 3 | Chạy giao diện với dữ liệu mô phỏng. Đọc sơ đồ từ webhook qua SQS đến hàm Lambda chuẩn hóa tin. | 08/12/2026 | 08/12/2026 | OmniInbox |
-| 3 | Kiểm tra log group ở Sydney, tạo metric filter cho lỗi chuẩn hóa và cấu hình cảnh báo qua SNS. | 08/12/2026 | 08/12/2026 | [CloudWatch](https://000008.awsfcaj.com/) |
-| 4 | Kiểm tra Security Group khi MobaXterm không kết nối được. Điều chỉnh quy tắc và đăng nhập lại qua SSH. | 09/12/2026 | 09/12/2026 | [EC2](https://000004.awsfcaj.com/) |
-| 4 | Kiểm tra endpoint và tài khoản MySQL. Thoát khỏi dấu nhắc `mysql>` để chạy lệnh Linux rồi xử lý lỗi thiếu thư viện khi khởi động Node.js. | 09/12/2026 | 09/12/2026 | [RDS](https://000005.awsfcaj.com/) |
+| 3 | Thiết lập cảnh báo CloudWatch qua SNS cho lỗi chuẩn hóa tin nhắn của OmniInbox. | 08/12/2026 | 08/12/2026 | [CloudWatch](https://000008.awsfcaj.com/) |
+| 4 | Khắc phục lỗi kết nối để chạy ứng dụng Node.js trên EC2 với MySQL trên RDS. | 09/12/2026 | 09/12/2026 | [RDS](https://000005.awsfcaj.com/) |
 
 ### Kết quả đạt được tuần 11
 

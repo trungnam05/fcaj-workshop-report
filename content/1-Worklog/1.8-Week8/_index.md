@@ -13,16 +13,15 @@ pre: " <b> 1.8. </b> "
 
 ### Tasks for the Week
 
-<table class="study-week">
-<thead><tr><th scope="col">Day</th><th scope="col">Task</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Reference</th></tr></thead>
-<tbody>
-<tr><td rowspan="5">Mon–Fri</td><td>Follow the diagram from page load and sign-in to conversation access.</td><td rowspan="5">16 Nov 2026</td><td rowspan="5">20 Nov 2026</td><td><a href="https://000117.awsfcaj.com/">Serverless chat</a></td></tr>
-<tr><td>Compare log entries, time-series metrics and request traces.</td><td><a href="https://000085.awsfcaj.com/">CloudWatch &amp; X-Ray</a></td></tr>
-<tr><td>Study the analysis of cost and usage reports.</td><td><a href="https://000040.awsfcaj.com/">Glue &amp; Athena</a></td></tr>
-<tr><td>Review the migration of a virtual machine to AWS.</td><td><a href="https://000014.awsfcaj.com/">VM Import/Export</a></td></tr>
-<tr><td>Compare schema conversion and data migration between database engines.</td><td><a href="https://000043.awsfcaj.com/">AWS SCT &amp; DMS</a></td></tr>
-</tbody>
-</table>
+| Day | Task | Start date | Completion date | Reference |
+| --- | --- | --- | --- | --- |
+| Mon | Follow the diagram from page load and sign-in to conversation access. | 16 Nov 2026 | 16 Nov 2026 | [Serverless chat](https://000117.awsfcaj.com/) |
+| Tue | Compare log entries, time-series metrics and request traces. | 17 Nov 2026 | 17 Nov 2026 | [CloudWatch & X-Ray](https://000085.awsfcaj.com/) |
+| Wed | Study the analysis of cost and usage reports. | 18 Nov 2026 | 18 Nov 2026 | [Glue & Athena](https://000040.awsfcaj.com/) |
+| Thu | Review the migration of a virtual machine to AWS. | 19 Nov 2026 | 19 Nov 2026 | [VM Import/Export](https://000014.awsfcaj.com/) |
+| Fri | Compare schema conversion and data migration between database engines. | 20 Nov 2026 | 20 Nov 2026 | [AWS SCT & DMS](https://000043.awsfcaj.com/) |
+
+*The daily dates are estimates based on the weekly study schedule.*
 
 ### Week 8 Results
 

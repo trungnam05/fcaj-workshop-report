@@ -13,15 +13,15 @@ pre: " <b> 1.3. </b> "
 
 ### Tasks for the Week
 
-<table class="study-week">
-<thead><tr><th scope="col">Day</th><th scope="col">Task</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Reference</th></tr></thead>
-<tbody>
-<tr><td rowspan="4">Mon–Fri</td><td>Review VPCs, subnets, route tables and internet gateways in the network diagram.</td><td rowspan="4">12 Oct 2026</td><td rowspan="4">16 Oct 2026</td><td><a href="https://000003.awsfcaj.com/">Amazon VPC</a></td></tr>
-<tr><td>Review how to restrict the sources allowed to connect to EC2 over SSH.</td><td><a href="https://000004.awsfcaj.com/">Amazon EC2</a></td></tr>
-<tr><td>Identify the DB subnet group, endpoint and security group used by RDS.</td><td><a href="https://000005.awsfcaj.com/">Amazon RDS</a></td></tr>
-<tr><td>Review how to look up resource information from the command line.</td><td><a href="https://000011.awsfcaj.com/">AWS CLI</a></td></tr>
-</tbody>
-</table>
+| Day | Task | Start date | Completion date | Reference |
+| --- | --- | --- | --- | --- |
+| Mon | Locate the subnets in the VPC diagram. | 12 Oct 2026 | 12 Oct 2026 | [Amazon VPC](https://000003.awsfcaj.com/) |
+| Tue | Trace the route from a public subnet to the internet gateway. | 13 Oct 2026 | 13 Oct 2026 | [Amazon VPC](https://000003.awsfcaj.com/) |
+| Wed | Review how to restrict the sources allowed to connect to EC2 over SSH. | 14 Oct 2026 | 14 Oct 2026 | [Amazon EC2](https://000004.awsfcaj.com/) |
+| Thu | Identify the DB subnet group, endpoint and security group used by RDS. | 15 Oct 2026 | 15 Oct 2026 | [Amazon RDS](https://000005.awsfcaj.com/) |
+| Fri | Review how to look up resource information from the command line. | 16 Oct 2026 | 16 Oct 2026 | [AWS CLI](https://000011.awsfcaj.com/) |
+
+*The daily dates are estimates based on the weekly study schedule.*
 
 ### Week 3 Results
 

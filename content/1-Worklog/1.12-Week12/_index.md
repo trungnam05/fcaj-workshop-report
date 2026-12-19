@@ -15,13 +15,10 @@ pre: " <b> 1.12. </b> "
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Mon | Review both languages in Hugo and match CloudWatch and SNS screenshots to the monitoring outline. | 14 Dec 2026 | 14 Dec 2026 | Hugo · FCJ |
 | Mon | The team tests two message failures and records delivery to the dead-letter queue (DLQ). | 14 Dec 2026 | 14 Dec 2026 | OmniInbox · 5.4.3 |
 | Thu | Check the alarm for messages in the DLQ and record its initial state. | 17 Dec 2026 | 17 Dec 2026 | [SQS & SNS](https://000077.awsfcaj.com/) |
-| Fri | Check REST and WebSocket access logs and complete the bilingual monitoring guide. | 18 Dec 2026 | 18 Dec 2026 | OmniInbox · 5.3.7 |
-| Fri | Summarise the message flow tests and recalculate latency percentiles from the simulated WebChat data. | 18 Dec 2026 | 18 Dec 2026 | R1810 · R1812 |
-| Sat | Match both alarm histories to emails and review the cleanup instructions and each team member’s responsibilities. | 19 Dec 2026 | 19 Dec 2026 | OmniInbox · 5.4, 5.6 |
-| Sat | Edit a post about scheduling reports with EventBridge Scheduler and Lambda. | 19 Dec 2026 | 19 Dec 2026 | EventBridge Scheduler |
+| Fri | Compile the OmniInbox message flow and latency test results. | 18 Dec 2026 | 18 Dec 2026 | R1810 · R1812 |
+| Sat | Match CloudWatch alarm history to email notifications received through SNS. | 19 Dec 2026 | 19 Dec 2026 | OmniInbox · 5.4, 5.6 |
 
 ### Week 12 Results
 

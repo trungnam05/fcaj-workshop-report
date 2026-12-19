@@ -13,15 +13,15 @@ pre: " <b> 1.2. </b> "
 
 ### Các công việc cần triển khai trong tuần này
 
-<table class="study-week">
-<thead><tr><th scope="col">Thứ</th><th scope="col">Công việc</th><th scope="col">Từ ngày</th><th scope="col">Đến ngày</th><th scope="col">Nguồn tài liệu</th></tr></thead>
-<tbody>
-<tr><td rowspan="4">2–6</td><td>Tìm hiểu cách quản lý người dùng theo nhóm và đọc chính sách phân quyền.</td><td rowspan="4">05/10/2026</td><td rowspan="4">09/10/2026</td><td><a href="https://000002.awsfcaj.com/vi/">AWS IAM</a></td></tr>
-<tr><td>Tìm hiểu AMI, loại máy, key pair và Security Group.</td><td><a href="https://000004.awsfcaj.com/vi/">Amazon EC2</a></td></tr>
-<tr><td>Tìm hiểu cách ứng dụng trên EC2 truy cập dịch vụ AWS thông qua IAM Role.</td><td><a href="https://000048.awsfcaj.com/vi/">IAM Role for EC2</a></td></tr>
-<tr><td>So sánh cách lưu trữ website tĩnh trên S3 với cách chạy ứng dụng trên EC2.</td><td><a href="https://000057.awsfcaj.com/vi/">Amazon S3</a></td></tr>
-</tbody>
-</table>
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | Tìm hiểu cách tổ chức IAM User theo IAM Group. | 05/10/2026 | 05/10/2026 | [AWS IAM](https://000002.awsfcaj.com/vi/) |
+| 3 | Phân tích quyền truy cập tài nguyên trong một IAM policy mẫu. | 06/10/2026 | 06/10/2026 | [AWS IAM](https://000002.awsfcaj.com/vi/) |
+| 4 | Tìm hiểu AMI, loại máy, key pair và Security Group. | 07/10/2026 | 07/10/2026 | [Amazon EC2](https://000004.awsfcaj.com/vi/) |
+| 5 | Tìm hiểu cách ứng dụng trên EC2 truy cập dịch vụ AWS thông qua IAM Role. | 08/10/2026 | 08/10/2026 | [IAM Role for EC2](https://000048.awsfcaj.com/vi/) |
+| 6 | So sánh cách lưu trữ website tĩnh trên S3 với cách chạy ứng dụng trên EC2. | 09/10/2026 | 09/10/2026 | [Amazon S3](https://000057.awsfcaj.com/vi/) |
+
+*Ngày học trong bảng là ước lượng theo tiến độ của tuần.*
 
 ### Kết quả đạt được tuần 2
 

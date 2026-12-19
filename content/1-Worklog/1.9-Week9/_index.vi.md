@@ -13,16 +13,15 @@ pre: " <b> 1.9. </b> "
 
 ### Các công việc cần triển khai trong tuần này
 
-<table class="study-week">
-<thead><tr><th scope="col">Thứ</th><th scope="col">Công việc</th><th scope="col">Từ ngày</th><th scope="col">Đến ngày</th><th scope="col">Nguồn tài liệu</th></tr></thead>
-<tbody>
-<tr><td rowspan="5">2–6</td><td>Tìm hiểu cách lưu dữ liệu gốc và dữ liệu đã xử lý trên S3.</td><td rowspan="5">23/11/2026</td><td rowspan="5">27/11/2026</td><td><a href="https://000035.awsfcaj.com/vi/">Data Lake on AWS</a></td></tr>
-<tr><td>Tìm hiểu cách sử dụng SQL để truy vấn dữ liệu trên S3.</td><td><a href="https://000106.awsfcaj.com/vi/">Amazon Athena</a></td></tr>
-<tr><td>Xem quy trình tạo biểu đồ và bảng điều khiển từ tập dữ liệu mẫu.</td><td><a href="https://000073.awsfcaj.com/vi/">Amazon QuickSight</a></td></tr>
-<tr><td>Đọc phần giới thiệu Amazon SageMaker trong lộ trình học máy.</td><td><a href="https://cloudjourney.awsfcaj.com/7-aimlservice/">AI/ML on AWS</a></td></tr>
-<tr><td>Tìm hiểu hướng học liên quan đến vận hành và kiểm thử ứng dụng.</td><td><a href="https://cloudjourney.awsfcaj.com/8-fcjworkforce/">FCJ Workforce</a></td></tr>
-</tbody>
-</table>
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | Tìm hiểu cách lưu dữ liệu gốc và dữ liệu đã xử lý trên S3. | 23/11/2026 | 23/11/2026 | [Data Lake on AWS](https://000035.awsfcaj.com/vi/) |
+| 3 | Tìm hiểu cách sử dụng SQL để truy vấn dữ liệu trên S3. | 24/11/2026 | 24/11/2026 | [Amazon Athena](https://000106.awsfcaj.com/vi/) |
+| 4 | Xem quy trình tạo biểu đồ và bảng điều khiển từ tập dữ liệu mẫu. | 25/11/2026 | 25/11/2026 | [Amazon QuickSight](https://000073.awsfcaj.com/vi/) |
+| 5 | Đọc phần giới thiệu Amazon SageMaker trong lộ trình học máy. | 26/11/2026 | 26/11/2026 | [AI/ML on AWS](https://cloudjourney.awsfcaj.com/7-aimlservice/) |
+| 6 | Tìm hiểu hướng học liên quan đến vận hành và kiểm thử ứng dụng. | 27/11/2026 | 27/11/2026 | [FCJ Workforce](https://cloudjourney.awsfcaj.com/8-fcjworkforce/) |
+
+*Ngày học trong bảng là ước lượng theo tiến độ của tuần.*
 
 ### Kết quả đạt được tuần 9
 

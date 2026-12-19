@@ -13,15 +13,12 @@ pre: " <b> 1.1. </b> "
 
 ### Tasks for the Week
 
-<table class="study-week">
-<thead><tr><th scope="col">Day</th><th scope="col">Task</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Reference</th></tr></thead>
-<tbody>
-<tr><td rowspan="4">Thu–Fri</td><td>Register for AWS, complete account verification and sign in to the AWS Management Console.</td><td rowspan="4">1 Oct 2026</td><td rowspan="4">2 Oct 2026</td><td><a href="https://000001.awsfcaj.com/">AWS Free Tier</a></td></tr>
-<tr><td>Complete the five activities to earn an additional $100 in AWS credits.</td><td><a href="https://000001.awsfcaj.com/">Explore AWS</a></td></tr>
-<tr><td>Set up a budget and a cost alert threshold.</td><td><a href="https://000007.awsfcaj.com/">AWS Budgets</a></td></tr>
-<tr><td>Review how to file an account or billing support case.</td><td><a href="https://000009.awsfcaj.com/">AWS Support</a></td></tr>
-</tbody>
-</table>
+| Day | Task | Start date | Completion date | Reference |
+| --- | --- | --- | --- | --- |
+| Thu | Create an AWS account and receive the initial $100 in credits. | 1 Oct 2026 | 1 Oct 2026 | [AWS Free Tier](https://000001.awsfcaj.com/) |
+| Fri | Complete the five Explore AWS activities to earn another $100. | 2 Oct 2026 | 2 Oct 2026 | [Explore AWS](https://000001.awsfcaj.com/) |
+
+*The daily dates are estimates based on the weekly study schedule.*
 
 ### Week 1 Results
 

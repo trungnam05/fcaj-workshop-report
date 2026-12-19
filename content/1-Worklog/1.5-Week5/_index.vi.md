@@ -13,16 +13,15 @@ pre: " <b> 1.5. </b> "
 
 ### Các công việc cần triển khai trong tuần này
 
-<table class="study-week">
-<thead><tr><th scope="col">Thứ</th><th scope="col">Công việc</th><th scope="col">Từ ngày</th><th scope="col">Đến ngày</th><th scope="col">Nguồn tài liệu</th></tr></thead>
-<tbody>
-<tr><td rowspan="5">2–6</td><td>Phân tích luồng tải tệp từ trình duyệt qua CloudFront đến S3.</td><td rowspan="5">26/10/2026</td><td rowspan="5">30/10/2026</td><td><a href="https://000094.awsfcaj.com/vi/">CloudFront &amp; S3</a></td></tr>
-<tr><td>Tìm hiểu cách áp dụng quy tắc lọc yêu cầu web.</td><td><a href="https://000026.awsfcaj.com/">AWS WAF</a></td></tr>
-<tr><td>Tìm hiểu cách kiểm soát quyền truy cập bucket và đối tượng.</td><td><a href="https://000069.awsfcaj.com/">S3 Security</a></td></tr>
-<tr><td>Tìm hiểu bảng, khóa chính và chỉ mục phụ trong DynamoDB.</td><td><a href="https://000060.awsfcaj.com/vi/">DynamoDB</a></td></tr>
-<tr><td>So sánh cách đọc dữ liệu từ bộ nhớ đệm và từ nguồn dữ liệu gốc.</td><td><a href="https://000061.awsfcaj.com/vi/">ElastiCache</a></td></tr>
-</tbody>
-</table>
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | Phân tích luồng tải tệp từ trình duyệt qua CloudFront đến S3. | 26/10/2026 | 26/10/2026 | [CloudFront & S3](https://000094.awsfcaj.com/vi/) |
+| 3 | Tìm hiểu cách áp dụng quy tắc lọc yêu cầu web. | 27/10/2026 | 27/10/2026 | [AWS WAF](https://000026.awsfcaj.com/) |
+| 4 | Tìm hiểu cách kiểm soát quyền truy cập bucket và đối tượng. | 28/10/2026 | 28/10/2026 | [S3 Security](https://000069.awsfcaj.com/) |
+| 5 | Tìm hiểu bảng, khóa chính và chỉ mục phụ trong DynamoDB. | 29/10/2026 | 29/10/2026 | [DynamoDB](https://000060.awsfcaj.com/vi/) |
+| 6 | So sánh cách đọc dữ liệu từ bộ nhớ đệm và từ nguồn dữ liệu gốc. | 30/10/2026 | 30/10/2026 | [ElastiCache](https://000061.awsfcaj.com/vi/) |
+
+*Ngày học trong bảng là ước lượng theo tiến độ của tuần.*
 
 ### Kết quả đạt được tuần 5
 

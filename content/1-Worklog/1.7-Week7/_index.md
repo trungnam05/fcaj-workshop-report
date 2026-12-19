@@ -13,16 +13,15 @@ pre: " <b> 1.7. </b> "
 
 ### Tasks for the Week
 
-<table class="study-week">
-<thead><tr><th scope="col">Day</th><th scope="col">Task</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Reference</th></tr></thead>
-<tbody>
-<tr><td rowspan="5">Mon–Fri</td><td>Review the example of Lambda processing an S3 event and writing to DynamoDB.</td><td rowspan="5">9 Nov 2026</td><td rowspan="5">13 Nov 2026</td><td><a href="https://000078.awsfcaj.com/">Lambda &amp; DynamoDB</a></td></tr>
-<tr><td>Trace how the frontend calls an API to access data through Lambda.</td><td><a href="https://000079.awsfcaj.com/">API Gateway</a></td></tr>
-<tr><td>Review how a deployment template describes serverless resources.</td><td><a href="https://000080.awsfcaj.com/">AWS SAM</a></td></tr>
-<tr><td>Follow checkout and order handling in Book Store.</td><td><a href="https://000083.awsfcaj.com/">SQS &amp; SNS</a></td></tr>
-<tr><td>Review Lambda logs and distributed request tracing.</td><td><a href="https://000085.awsfcaj.com/">CloudWatch &amp; X-Ray</a></td></tr>
-</tbody>
-</table>
+| Day | Task | Start date | Completion date | Reference |
+| --- | --- | --- | --- | --- |
+| Mon | Review the example of Lambda processing an S3 event and writing to DynamoDB. | 9 Nov 2026 | 9 Nov 2026 | [Lambda & DynamoDB](https://000078.awsfcaj.com/) |
+| Tue | Trace how the frontend calls an API to access data through Lambda. | 10 Nov 2026 | 10 Nov 2026 | [API Gateway](https://000079.awsfcaj.com/) |
+| Wed | Review how a deployment template describes serverless resources. | 11 Nov 2026 | 11 Nov 2026 | [AWS SAM](https://000080.awsfcaj.com/) |
+| Thu | Follow checkout and order handling in Book Store. | 12 Nov 2026 | 12 Nov 2026 | [SQS & SNS](https://000083.awsfcaj.com/) |
+| Fri | Review Lambda logs and distributed request tracing. | 13 Nov 2026 | 13 Nov 2026 | [CloudWatch & X-Ray](https://000085.awsfcaj.com/) |
+
+*The daily dates are estimates based on the weekly study schedule.*
 
 ### Week 7 Results
 

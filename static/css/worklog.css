@@ -53,24 +53,3 @@ body[data-url*="/1-worklog/"] #body-inner :is(td,th) { text-align: left; line-he
 #body-inner > ul > li { margin: .45rem 0; }
 #body-inner > ul ul { margin: .35rem 0 .75rem; }
 #body-inner > ul ul li { margin: .25rem 0; }
-#body-inner table.study-week td[rowspan] { vertical-align: top; white-space: nowrap; }
-body[data-url*="/1-worklog/"] #body-inner table.study-week tbody tr:not(:first-child) td:first-child {
-  white-space: normal;
-  font-weight: inherit;
-  color: inherit;
-}
-@media (max-width: 1050px) {
-  body[data-url*="/1-worklog/"] #body-inner table.study-week tbody tr:not(:first-child) td:nth-child(2) { min-width: 7.5rem; }
-}
-@media (max-width: 680px) {
-  body[data-url*="/1-worklog/"] #body-inner table.study-week tbody tr:not(:first-child) td:first-child {
-    grid-column: 1 / -1;
-    grid-row: 1;
-    font-size: 1rem;
-  }
-  body[data-url*="/1-worklog/"] #body-inner table.study-week tbody tr:not(:first-child) td:last-child {
-    grid-column: 1 / -1;
-    grid-row: 2;
-    font-size: .91rem;
-  }
-}

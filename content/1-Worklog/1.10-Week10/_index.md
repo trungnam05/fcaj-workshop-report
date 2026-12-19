@@ -15,9 +15,10 @@ pre: " <b> 1.10. </b> "
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Fri | Organise my AWS Budgets, AWS Support and IAM notes for use during the lab. | 4 Dec 2026 | 4 Dec 2026 | [Cloud Journey](https://cloudjourney.awsfcaj.com/1-explore/) |
-| Fri | Try SSH from PowerShell and inspect the permissions on the `.pem` file after OpenSSH rejects it. | 4 Dec 2026 | 4 Dec 2026 | [EC2](https://000004.awsfcaj.com/) |
-| Sat | Consider how two agents looking at the same conversation can tell who is responsible for replying. | ~5 Dec 2026 | ~5 Dec 2026 | OmniInbox |
+| Fri | Diagnose the private key permission error during an SSH attempt from PowerShell. | 4 Dec 2026 | 4 Dec 2026 | [EC2](https://000004.awsfcaj.com/) |
+| Sat | Consider how two agents looking at the same conversation can tell who is responsible for replying. | 5 Dec 2026 | 5 Dec 2026 | OmniInbox |
+
+*I began exploring OmniInbox around 5 December.*
 
 ### Week 10 Results
 

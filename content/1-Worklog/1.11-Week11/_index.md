@@ -15,10 +15,8 @@ pre: " <b> 1.11. </b> "
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Tue | Run the interface with mock data and trace messages from the webhook through SQS to the normalizer Lambda. | 8 Dec 2026 | 8 Dec 2026 | OmniInbox |
-| Tue | Check the Sydney log groups, create a metric filter for normalization failures and configure an alarm with SNS. | 8 Dec 2026 | 8 Dec 2026 | [CloudWatch](https://000008.awsfcaj.com/) |
-| Wed | Inspect the security group after MobaXterm fails to connect, correct the rule and sign in over SSH. | 9 Dec 2026 | 9 Dec 2026 | [EC2](https://000004.awsfcaj.com/) |
-| Wed | Check the MySQL endpoint and login, leave the `mysql>` prompt to run Linux commands and resolve a missing Node.js dependency. | 9 Dec 2026 | 9 Dec 2026 | [RDS](https://000005.awsfcaj.com/) |
+| Tue | Configure a CloudWatch alarm with SNS notifications for OmniInbox message normalization failures. | 8 Dec 2026 | 8 Dec 2026 | [CloudWatch](https://000008.awsfcaj.com/) |
+| Wed | Resolve connectivity issues to run the Node.js application on EC2 with MySQL on RDS. | 9 Dec 2026 | 9 Dec 2026 | [RDS](https://000005.awsfcaj.com/) |
 
 ### Week 11 Results
 

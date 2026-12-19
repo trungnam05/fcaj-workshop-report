@@ -13,15 +13,12 @@ pre: " <b> 1.1. </b> "
 
 ### Các công việc cần triển khai trong tuần này
 
-<table class="study-week">
-<thead><tr><th scope="col">Thứ</th><th scope="col">Công việc</th><th scope="col">Từ ngày</th><th scope="col">Đến ngày</th><th scope="col">Nguồn tài liệu</th></tr></thead>
-<tbody>
-<tr><td rowspan="4">5–6</td><td>Đăng ký tài khoản AWS, hoàn tất xác minh và đăng nhập AWS Management Console.</td><td rowspan="4">01/10/2026</td><td rowspan="4">02/10/2026</td><td><a href="https://000001.awsfcaj.com/vi/">AWS Free Tier</a></td></tr>
-<tr><td>Hoàn thành 5 hoạt động trong Explore AWS để nhận thêm 100 USD.</td><td><a href="https://000001.awsfcaj.com/vi/">Explore AWS</a></td></tr>
-<tr><td>Thiết lập ngân sách và chọn ngưỡng gửi cảnh báo chi phí.</td><td><a href="https://000007.awsfcaj.com/">AWS Budgets</a></td></tr>
-<tr><td>Tìm hiểu cách gửi yêu cầu hỗ trợ về tài khoản và hóa đơn.</td><td><a href="https://000009.awsfcaj.com/vi/">AWS Support</a></td></tr>
-</tbody>
-</table>
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 5 | Tạo tài khoản AWS và nhận 100 USD tín dụng ban đầu. | 01/10/2026 | 01/10/2026 | [AWS Free Tier](https://000001.awsfcaj.com/vi/) |
+| 6 | Hoàn thành 5 hoạt động trong Explore AWS để nhận thêm 100 USD. | 02/10/2026 | 02/10/2026 | [Explore AWS](https://000001.awsfcaj.com/vi/) |
+
+*Ngày học trong bảng là ước lượng theo tiến độ của tuần.*
 
 ### Kết quả đạt được tuần 1
 

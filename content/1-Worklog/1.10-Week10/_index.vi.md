@@ -15,9 +15,10 @@ pre: " <b> 1.10. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 6 | Sắp xếp lại ghi chú về AWS Budgets, AWS Support và IAM để tra cứu trong lúc làm lab. | 04/12/2026 | 04/12/2026 | [Cloud Journey](https://cloudjourney.awsfcaj.com/1-explore/) |
-| 6 | Thử SSH từ PowerShell và kiểm tra quyền đọc tệp `.pem` sau khi OpenSSH từ chối sử dụng khóa. | 04/12/2026 | 04/12/2026 | [EC2](https://000004.awsfcaj.com/) |
-| 7 | Tìm hiểu tình huống hai nhân viên cùng mở một hội thoại và cần biết ai đang phụ trách trả lời. | ~05/12/2026 | ~05/12/2026 | OmniInbox |
+| 6 | Thử kết nối SSH đến EC2 từ PowerShell và xác định lỗi quyền đọc khóa riêng. | 04/12/2026 | 04/12/2026 | [EC2](https://000004.awsfcaj.com/) |
+| 7 | Tìm hiểu tình huống hai nhân viên cùng mở một hội thoại và cần biết ai đang phụ trách trả lời. | 05/12/2026 | 05/12/2026 | OmniInbox |
+
+*Ngày bắt đầu tìm hiểu OmniInbox là khoảng 05/12.*
 
 ### Kết quả đạt được tuần 10
 

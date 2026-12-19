@@ -13,16 +13,15 @@ pre: " <b> 1.6. </b> "
 
 ### Các công việc cần triển khai trong tuần này
 
-<table class="study-week">
-<thead><tr><th scope="col">Thứ</th><th scope="col">Công việc</th><th scope="col">Từ ngày</th><th scope="col">Đến ngày</th><th scope="col">Nguồn tài liệu</th></tr></thead>
-<tbody>
-<tr><td rowspan="5">2–6</td><td>Đọc ví dụ quản lý thông tin đăng nhập RDS cho ứng dụng chạy trên Fargate.</td><td rowspan="5">02/11/2026</td><td rowspan="5">06/11/2026</td><td><a href="https://000096.awsfcaj.com/">Secrets Manager</a></td></tr>
-<tr><td>Tìm hiểu cách sử dụng khóa KMS để mã hóa đối tượng S3.</td><td><a href="https://000033.awsfcaj.com/vi/">AWS KMS</a></td></tr>
-<tr><td>Tìm hiểu cách ứng dụng xác thực người dùng với Cognito.</td><td><a href="https://000141.awsfcaj.com/vi/">Amazon Cognito</a></td></tr>
-<tr><td>Xem quy trình đưa image lên ECR, khai báo tác vụ và tạo ECS service.</td><td><a href="https://000016.awsfcaj.com/">Amazon ECS</a></td></tr>
-<tr><td>Xác định các bước trong quy trình cập nhật ứng dụng khi mã nguồn thay đổi.</td><td><a href="https://000017.awsfcaj.com/vi/">CI/CD for ECS</a></td></tr>
-</tbody>
-</table>
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | Đọc ví dụ quản lý thông tin đăng nhập RDS cho ứng dụng chạy trên Fargate. | 02/11/2026 | 02/11/2026 | [Secrets Manager](https://000096.awsfcaj.com/) |
+| 3 | Tìm hiểu cách sử dụng khóa KMS để mã hóa đối tượng S3. | 03/11/2026 | 03/11/2026 | [AWS KMS](https://000033.awsfcaj.com/vi/) |
+| 4 | Tìm hiểu cách ứng dụng xác thực người dùng với Cognito. | 04/11/2026 | 04/11/2026 | [Amazon Cognito](https://000141.awsfcaj.com/vi/) |
+| 5 | Xem quy trình đưa image lên ECR, khai báo tác vụ và tạo ECS service. | 05/11/2026 | 05/11/2026 | [Amazon ECS](https://000016.awsfcaj.com/) |
+| 6 | Xác định các bước trong quy trình cập nhật ứng dụng khi mã nguồn thay đổi. | 06/11/2026 | 06/11/2026 | [CI/CD for ECS](https://000017.awsfcaj.com/vi/) |
+
+*Ngày học trong bảng là ước lượng theo tiến độ của tuần.*
 
 ### Kết quả đạt được tuần 6
 

@@ -13,15 +13,15 @@ pre: " <b> 1.2. </b> "
 
 ### Tasks for the Week
 
-<table class="study-week">
-<thead><tr><th scope="col">Day</th><th scope="col">Task</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Reference</th></tr></thead>
-<tbody>
-<tr><td rowspan="4">Mon–Fri</td><td>Review user groups and read a sample permissions policy.</td><td rowspan="4">5 Oct 2026</td><td rowspan="4">9 Oct 2026</td><td><a href="https://000002.awsfcaj.com/">AWS IAM</a></td></tr>
-<tr><td>Review AMIs, instance types, key pairs and security groups.</td><td><a href="https://000004.awsfcaj.com/">Amazon EC2</a></td></tr>
-<tr><td>Study how applications on EC2 access AWS services through an IAM role.</td><td><a href="https://000048.awsfcaj.com/">IAM Role for EC2</a></td></tr>
-<tr><td>Compare static website hosting on S3 with running an application on EC2.</td><td><a href="https://000057.awsfcaj.com/">Amazon S3</a></td></tr>
-</tbody>
-</table>
+| Day | Task | Start date | Completion date | Reference |
+| --- | --- | --- | --- | --- |
+| Mon | Review how IAM groups organise users. | 5 Oct 2026 | 5 Oct 2026 | [AWS IAM](https://000002.awsfcaj.com/) |
+| Tue | Analyse resource permissions in a sample IAM policy. | 6 Oct 2026 | 6 Oct 2026 | [AWS IAM](https://000002.awsfcaj.com/) |
+| Wed | Review AMIs, instance types, key pairs and security groups. | 7 Oct 2026 | 7 Oct 2026 | [Amazon EC2](https://000004.awsfcaj.com/) |
+| Thu | Study how applications on EC2 access AWS services through an IAM role. | 8 Oct 2026 | 8 Oct 2026 | [IAM Role for EC2](https://000048.awsfcaj.com/) |
+| Fri | Compare static website hosting on S3 with running an application on EC2. | 9 Oct 2026 | 9 Oct 2026 | [Amazon S3](https://000057.awsfcaj.com/) |
+
+*The daily dates are estimates based on the weekly study schedule.*
 
 ### Week 2 Results
 

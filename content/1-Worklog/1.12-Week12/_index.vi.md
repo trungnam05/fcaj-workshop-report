@@ -15,13 +15,10 @@ pre: " <b> 1.12. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Rà soát Worklog hai ngôn ngữ trên Hugo và đối chiếu ảnh cấu hình CloudWatch, SNS với đề cương giám sát. | 14/12/2026 | 14/12/2026 | Hugo · FCJ |
 | 2 | Nhóm kiểm thử hai lượt xử lý tin lỗi và ghi nhận kết quả chuyển tin vào hàng đợi lỗi (DLQ). | 14/12/2026 | 14/12/2026 | OmniInbox · 5.4.3 |
 | 5 | Kiểm tra cấu hình cảnh báo khi có tin trong DLQ và lưu ảnh trạng thái ban đầu. | 17/12/2026 | 17/12/2026 | [SQS & SNS](https://000077.awsfcaj.com/) |
-| 6 | Đối chiếu access log của REST và WebSocket. Hoàn thiện hướng dẫn giám sát bằng tiếng Việt và tiếng Anh. | 18/12/2026 | 18/12/2026 | OmniInbox · 5.3.7 |
-| 6 | Tổng hợp kết quả kiểm thử luồng tin nhắn và tính lại các phân vị độ trễ từ dữ liệu WebChat mô phỏng. | 18/12/2026 | 18/12/2026 | R1810 · R1812 |
-| 7 | Đối chiếu lịch sử hai cảnh báo với email. Rà lại hướng dẫn dọn tài nguyên và phần việc của từng thành viên. | 19/12/2026 | 19/12/2026 | OmniInbox · 5.4, 5.6 |
-| 7 | Biên tập bài viết về cách gửi báo cáo định kỳ bằng EventBridge Scheduler và Lambda. | 19/12/2026 | 19/12/2026 | EventBridge Scheduler |
+| 6 | Tổng hợp kết quả kiểm thử luồng tin nhắn và độ trễ của OmniInbox. | 18/12/2026 | 18/12/2026 | R1810 · R1812 |
+| 7 | Đối chiếu lịch sử cảnh báo CloudWatch với email nhận được qua SNS. | 19/12/2026 | 19/12/2026 | OmniInbox · 5.4, 5.6 |
 
 ### Kết quả đạt được tuần 12
 

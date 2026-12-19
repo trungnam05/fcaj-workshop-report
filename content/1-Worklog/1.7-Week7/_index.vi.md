@@ -13,16 +13,15 @@ pre: " <b> 1.7. </b> "
 
 ### Các công việc cần triển khai trong tuần này
 
-<table class="study-week">
-<thead><tr><th scope="col">Thứ</th><th scope="col">Công việc</th><th scope="col">Từ ngày</th><th scope="col">Đến ngày</th><th scope="col">Nguồn tài liệu</th></tr></thead>
-<tbody>
-<tr><td rowspan="5">2–6</td><td>Đọc ví dụ Lambda nhận sự kiện từ S3 và ghi dữ liệu vào DynamoDB.</td><td rowspan="5">09/11/2026</td><td rowspan="5">13/11/2026</td><td><a href="https://000078.awsfcaj.com/vi/">Lambda &amp; DynamoDB</a></td></tr>
-<tr><td>Tìm hiểu cách giao diện gọi API để truy cập dữ liệu thông qua Lambda.</td><td><a href="https://000079.awsfcaj.com/vi/">API Gateway</a></td></tr>
-<tr><td>Xem cách mô tả tài nguyên serverless trong mẫu triển khai.</td><td><a href="https://000080.awsfcaj.com/vi/">AWS SAM</a></td></tr>
-<tr><td>Phân tích các bước đặt hàng và xử lý đơn hàng trong Book Store.</td><td><a href="https://000083.awsfcaj.com/vi/">SQS &amp; SNS</a></td></tr>
-<tr><td>Tìm hiểu cách kiểm tra log Lambda và truy vết yêu cầu.</td><td><a href="https://000085.awsfcaj.com/">CloudWatch &amp; X-Ray</a></td></tr>
-</tbody>
-</table>
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | Đọc ví dụ Lambda nhận sự kiện từ S3 và ghi dữ liệu vào DynamoDB. | 09/11/2026 | 09/11/2026 | [Lambda & DynamoDB](https://000078.awsfcaj.com/vi/) |
+| 3 | Tìm hiểu cách giao diện gọi API để truy cập dữ liệu thông qua Lambda. | 10/11/2026 | 10/11/2026 | [API Gateway](https://000079.awsfcaj.com/vi/) |
+| 4 | Xem cách mô tả tài nguyên serverless trong mẫu triển khai. | 11/11/2026 | 11/11/2026 | [AWS SAM](https://000080.awsfcaj.com/vi/) |
+| 5 | Phân tích các bước đặt hàng và xử lý đơn hàng trong Book Store. | 12/11/2026 | 12/11/2026 | [SQS & SNS](https://000083.awsfcaj.com/vi/) |
+| 6 | Tìm hiểu cách kiểm tra log Lambda và truy vết yêu cầu. | 13/11/2026 | 13/11/2026 | [CloudWatch & X-Ray](https://000085.awsfcaj.com/) |
+
+*Ngày học trong bảng là ước lượng theo tiến độ của tuần.*
 
 ### Kết quả đạt được tuần 7
 

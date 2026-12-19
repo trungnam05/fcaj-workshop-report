@@ -13,16 +13,15 @@ pre: " <b> 1.8. </b> "
 
 ### Các công việc cần triển khai trong tuần này
 
-<table class="study-week">
-<thead><tr><th scope="col">Thứ</th><th scope="col">Công việc</th><th scope="col">Từ ngày</th><th scope="col">Đến ngày</th><th scope="col">Nguồn tài liệu</th></tr></thead>
-<tbody>
-<tr><td rowspan="5">2–6</td><td>Đọc sơ đồ từ lúc người dùng tải trang, đăng nhập đến khi truy cập hội thoại.</td><td rowspan="5">16/11/2026</td><td rowspan="5">20/11/2026</td><td><a href="https://000117.awsfcaj.com/">Serverless chat</a></td></tr>
-<tr><td>Đối chiếu thông tin trong log, chỉ số theo thời gian và dấu vết của một yêu cầu.</td><td><a href="https://000085.awsfcaj.com/">CloudWatch &amp; X-Ray</a></td></tr>
-<tr><td>Tìm hiểu quy trình phân tích báo cáo chi phí và mức sử dụng tài nguyên.</td><td><a href="https://000040.awsfcaj.com/vi/">Glue &amp; Athena</a></td></tr>
-<tr><td>Tìm hiểu trường hợp di chuyển một máy ảo lên AWS.</td><td><a href="https://000014.awsfcaj.com/vi/">VM Import/Export</a></td></tr>
-<tr><td>Phân biệt chuyển đổi lược đồ và di chuyển dữ liệu giữa hai hệ quản trị cơ sở dữ liệu.</td><td><a href="https://000043.awsfcaj.com/vi/">AWS SCT &amp; DMS</a></td></tr>
-</tbody>
-</table>
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | Đọc sơ đồ từ lúc người dùng tải trang, đăng nhập đến khi truy cập hội thoại. | 16/11/2026 | 16/11/2026 | [Serverless chat](https://000117.awsfcaj.com/) |
+| 3 | Đối chiếu thông tin trong log, chỉ số theo thời gian và dấu vết của một yêu cầu. | 17/11/2026 | 17/11/2026 | [CloudWatch & X-Ray](https://000085.awsfcaj.com/) |
+| 4 | Tìm hiểu quy trình phân tích báo cáo chi phí và mức sử dụng tài nguyên. | 18/11/2026 | 18/11/2026 | [Glue & Athena](https://000040.awsfcaj.com/vi/) |
+| 5 | Tìm hiểu trường hợp di chuyển một máy ảo lên AWS. | 19/11/2026 | 19/11/2026 | [VM Import/Export](https://000014.awsfcaj.com/vi/) |
+| 6 | Phân biệt chuyển đổi lược đồ và di chuyển dữ liệu giữa hai hệ quản trị cơ sở dữ liệu. | 20/11/2026 | 20/11/2026 | [AWS SCT & DMS](https://000043.awsfcaj.com/vi/) |
+
+*Ngày học trong bảng là ước lượng theo tiến độ của tuần.*
 
 ### Kết quả đạt được tuần 8
 

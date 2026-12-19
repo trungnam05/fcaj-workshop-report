@@ -13,16 +13,15 @@ pre: " <b> 1.9. </b> "
 
 ### Tasks for the Week
 
-<table class="study-week">
-<thead><tr><th scope="col">Day</th><th scope="col">Task</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Reference</th></tr></thead>
-<tbody>
-<tr><td rowspan="5">Mon–Fri</td><td>Review how S3 stores raw and processed data.</td><td rowspan="5">23 Nov 2026</td><td rowspan="5">27 Nov 2026</td><td><a href="https://000035.awsfcaj.com/">Data Lake on AWS</a></td></tr>
-<tr><td>Review SQL queries over data stored in S3.</td><td><a href="https://000106.awsfcaj.com/">Amazon Athena</a></td></tr>
-<tr><td>Study how a sample dataset becomes a chart and a dashboard.</td><td><a href="https://000073.awsfcaj.com/">Amazon QuickSight</a></td></tr>
-<tr><td>Read the introduction to Amazon SageMaker in the machine learning track.</td><td><a href="https://cloudjourney.awsfcaj.com/7-aimlservice/">AI/ML on AWS</a></td></tr>
-<tr><td>Review learning tracks related to application operations and testing.</td><td><a href="https://cloudjourney.awsfcaj.com/8-fcjworkforce/">FCJ Workforce</a></td></tr>
-</tbody>
-</table>
+| Day | Task | Start date | Completion date | Reference |
+| --- | --- | --- | --- | --- |
+| Mon | Review how S3 stores raw and processed data. | 23 Nov 2026 | 23 Nov 2026 | [Data Lake on AWS](https://000035.awsfcaj.com/) |
+| Tue | Review SQL queries over data stored in S3. | 24 Nov 2026 | 24 Nov 2026 | [Amazon Athena](https://000106.awsfcaj.com/) |
+| Wed | Study how a sample dataset becomes a chart and a dashboard. | 25 Nov 2026 | 25 Nov 2026 | [Amazon QuickSight](https://000073.awsfcaj.com/) |
+| Thu | Read the introduction to Amazon SageMaker in the machine learning track. | 26 Nov 2026 | 26 Nov 2026 | [AI/ML on AWS](https://cloudjourney.awsfcaj.com/7-aimlservice/) |
+| Fri | Review learning tracks related to application operations and testing. | 27 Nov 2026 | 27 Nov 2026 | [FCJ Workforce](https://cloudjourney.awsfcaj.com/8-fcjworkforce/) |
+
+*The daily dates are estimates based on the weekly study schedule.*
 
 ### Week 9 Results
 

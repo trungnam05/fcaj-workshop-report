@@ -13,15 +13,15 @@ pre: " <b> 1.3. </b> "
 
 ### Các công việc cần triển khai trong tuần này
 
-<table class="study-week">
-<thead><tr><th scope="col">Thứ</th><th scope="col">Công việc</th><th scope="col">Từ ngày</th><th scope="col">Đến ngày</th><th scope="col">Nguồn tài liệu</th></tr></thead>
-<tbody>
-<tr><td rowspan="4">2–6</td><td>Đọc sơ đồ VPC, subnet, bảng định tuyến và Internet Gateway.</td><td rowspan="4">12/10/2026</td><td rowspan="4">16/10/2026</td><td><a href="https://000003.awsfcaj.com/">Amazon VPC</a></td></tr>
-<tr><td>Xem cách giới hạn nguồn được phép kết nối SSH vào EC2.</td><td><a href="https://000004.awsfcaj.com/vi/">Amazon EC2</a></td></tr>
-<tr><td>Tìm hiểu DB subnet group, endpoint và Security Group của RDS.</td><td><a href="https://000005.awsfcaj.com/vi/">Amazon RDS</a></td></tr>
-<tr><td>Tìm hiểu cách tra cứu thông tin tài nguyên bằng dòng lệnh.</td><td><a href="https://000011.awsfcaj.com/">AWS CLI</a></td></tr>
-</tbody>
-</table>
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | Xác định vị trí các subnet trong sơ đồ VPC. | 12/10/2026 | 12/10/2026 | [Amazon VPC](https://000003.awsfcaj.com/) |
+| 3 | Lần theo tuyến từ public subnet đến Internet Gateway. | 13/10/2026 | 13/10/2026 | [Amazon VPC](https://000003.awsfcaj.com/) |
+| 4 | Xem cách giới hạn nguồn được phép kết nối SSH vào EC2. | 14/10/2026 | 14/10/2026 | [Amazon EC2](https://000004.awsfcaj.com/vi/) |
+| 5 | Tìm hiểu DB subnet group, endpoint và Security Group của RDS. | 15/10/2026 | 15/10/2026 | [Amazon RDS](https://000005.awsfcaj.com/vi/) |
+| 6 | Tìm hiểu cách tra cứu thông tin tài nguyên bằng dòng lệnh. | 16/10/2026 | 16/10/2026 | [AWS CLI](https://000011.awsfcaj.com/) |
+
+*Ngày học trong bảng là ước lượng theo tiến độ của tuần.*
 
 ### Kết quả đạt được tuần 3
 

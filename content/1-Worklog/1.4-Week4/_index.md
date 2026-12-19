@@ -13,14 +13,15 @@ pre: " <b> 1.4. </b> "
 
 ### Tasks for the Week
 
-<table class="study-week">
-<thead><tr><th scope="col">Day</th><th scope="col">Task</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Reference</th></tr></thead>
-<tbody>
-<tr><td rowspan="3">Mon–Fri</td><td>Review the application architecture with Elastic Load Balancing and an Auto Scaling group.</td><td rowspan="3">19 Oct 2026</td><td rowspan="3">23 Oct 2026</td><td><a href="https://000006.awsfcaj.com/">EC2 Auto Scaling</a></td></tr>
-<tr><td>Compare CPU metrics with application logs over the same interval.</td><td><a href="https://000008.awsfcaj.com/">CloudWatch</a></td></tr>
-<tr><td>Study scheduled start and stop operations for instances used during specific hours.</td><td><a href="https://000022.awsfcaj.com/">AWS Lambda</a></td></tr>
-</tbody>
-</table>
+| Day | Task | Start date | Completion date | Reference |
+| --- | --- | --- | --- | --- |
+| Mon | Study how Elastic Load Balancing distributes requests to EC2 instances. | 19 Oct 2026 | 19 Oct 2026 | [EC2 Auto Scaling](https://000006.awsfcaj.com/) |
+| Tue | Review how an Auto Scaling group adjusts capacity to demand. | 20 Oct 2026 | 20 Oct 2026 | [EC2 Auto Scaling](https://000006.awsfcaj.com/) |
+| Wed | Read the CPUUtilization chart in CloudWatch. | 21 Oct 2026 | 21 Oct 2026 | [CloudWatch](https://000008.awsfcaj.com/) |
+| Thu | Compare CPU metrics with application logs over the same interval. | 22 Oct 2026 | 22 Oct 2026 | [CloudWatch](https://000008.awsfcaj.com/) |
+| Fri | Study scheduled start and stop operations for instances used during specific hours. | 23 Oct 2026 | 23 Oct 2026 | [AWS Lambda](https://000022.awsfcaj.com/) |
+
+*The daily dates are estimates based on the weekly study schedule.*
 
 ### Week 4 Results
 
