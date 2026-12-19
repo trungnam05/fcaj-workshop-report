@@ -6,35 +6,31 @@ chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
-**23 Nov – 27 Nov · Message data and the initial plans for OmniInbox**
+### Week 9 Objectives
 
-### Week 9 objectives
+- Study how AWS services store, query and visualise data.
+- Distinguish statistical reporting from machine learning classification.
 
-Identify the data needed to count daily messages and classify their content.
+### Tasks for the Week
 
-### Weekly tasks
+<table class="study-week">
+<thead><tr><th scope="col">Day</th><th scope="col">Task</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Reference</th></tr></thead>
+<tbody>
+<tr><td rowspan="5">Mon–Fri</td><td>Review how S3 stores raw and processed data.</td><td rowspan="5">23 Nov 2026</td><td rowspan="5">27 Nov 2026</td><td><a href="https://000035.awsfcaj.com/">Data Lake on AWS</a></td></tr>
+<tr><td>Review SQL queries over data stored in S3.</td><td><a href="https://000106.awsfcaj.com/">Amazon Athena</a></td></tr>
+<tr><td>Study how a sample dataset becomes a chart and a dashboard.</td><td><a href="https://000073.awsfcaj.com/">Amazon QuickSight</a></td></tr>
+<tr><td>Read the introduction to Amazon SageMaker in the machine learning track.</td><td><a href="https://cloudjourney.awsfcaj.com/7-aimlservice/">AI/ML on AWS</a></td></tr>
+<tr><td>Review learning tracks related to application operations and testing.</td><td><a href="https://cloudjourney.awsfcaj.com/8-fcjworkforce/">FCJ Workforce</a></td></tr>
+</tbody>
+</table>
 
-*Reading and review dates are approximate.*
+### Week 9 Results
 
-| Day | Task | Start date | Completion date | Reference |
-| --- | --- | --- | --- | --- |
-| Mon | Study the distinction between raw files and data prepared for queries. | 23 Nov 2026 | 23 Nov 2026 | [Data lake](https://000035.awsfcaj.com/) |
-| Tue | Review daily counts in Athena and how to display them in QuickSight. | 24 Nov 2026 | 24 Nov 2026 | [Athena](https://000106.awsfcaj.com/) |
-| Wed | Revisit the EC2–RDS diagram and note where to find the MySQL endpoint and port. | 25 Nov 2026 | 25 Nov 2026 | [Amazon RDS](https://000005.awsfcaj.com/) |
-| Thu | Read about preparing training data and evaluating a classifier. | 26 Nov 2026 | 26 Nov 2026 | [AI/ML](https://cloudjourney.awsfcaj.com/7-aimlservice/) |
-| Fri | Compare FCJ learning tracks with my interest in monitoring and testing. | 27 Nov 2026 | 27 Nov 2026 | [FCJ Workforce](https://cloudjourney.awsfcaj.com/8-fcjworkforce/) |
-
-### Week 9 results
-
-Counting daily messages requires a timestamp and an identifier to eliminate duplicates. Classifying complaints also requires labelled examples to evaluate predictions. I studied the machine learning example in the guide.
-
-The team began defining the scope and architecture of **OmniInbox** this week. I started looking into the project [around 5 December](../1.10-week10/), focusing on what happens when a customer sends a message that an agent cannot see.
-
-<details>
-<summary><strong>Related Cloud Journey workshops</strong></summary>
-
-- **Data and analytics** · [Data lake](https://000035.awsfcaj.com/) · [S3 data lake](https://000070.awsfcaj.com/) · [Analytics](https://000072.awsfcaj.com/) · [QuickSight](https://000073.awsfcaj.com/) · [Data engineering](https://000105.awsfcaj.com/) · [Athena](https://000106.awsfcaj.com/) · [PostgreSQL I](https://000115.awsfcaj.com/) · [PostgreSQL II](https://000116.awsfcaj.com/)
-- **Artificial intelligence and machine learning** · [SageMaker & Immersion Day](https://000200.awsfcaj.com/)
-- **Programme** · [Learning tracks, projects and FAQ](https://cloudjourney.awsfcaj.com/8-fcjworkforce/)
-
-</details>
+- Identified the role of each service in the analytics workflow.
+  - **Amazon S3** holds raw and processed data in a data lake.
+  - **Amazon Athena** runs SQL queries against data in S3.
+  - **Amazon QuickSight** uses datasets to build charts and dashboards.
+- Distinguished two questions about message data.
+  - Counting daily messages requires receipt times and message identifiers to avoid duplicates.
+  - Supervised complaint classification requires labelled examples and data for evaluation.
+- **Team progress** – The team began defining the scope and architecture of **OmniInbox**, a shared inbox for multiple channels. My involvement began in [week 10](../1.10-week10/).

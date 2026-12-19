@@ -6,35 +6,31 @@ chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
-**23/11 – 27/11 · Dữ liệu tin nhắn và giai đoạn lên ý tưởng OmniInbox**
-
 ### Mục tiêu tuần 9
 
-Tìm hiểu cách thống kê tin nhắn theo ngày và những dữ liệu cần có để phân loại nội dung.
+- Tìm hiểu cách lưu trữ, truy vấn và trực quan hóa dữ liệu trên AWS.
+- Phân biệt bài toán thống kê dữ liệu với bài toán phân loại bằng học máy.
 
-### Công việc trong tuần
+### Các công việc cần triển khai trong tuần này
 
-*Ngày đọc và ôn tập được ước lượng theo tuần.*
-
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
-| --- | --- | --- | --- | --- |
-| T2 | Đọc ví dụ lưu dữ liệu gốc và chuẩn bị dữ liệu để truy vấn. | 23/11/2026 | 23/11/2026 | [Data lake](https://000035.awsfcaj.com/) |
-| T3 | Xem cách đếm bản ghi theo ngày với Athena và trình bày kết quả bằng QuickSight. | 24/11/2026 | 24/11/2026 | [Athena](https://000106.awsfcaj.com/) |
-| T4 | Ôn lại sơ đồ EC2–RDS, ghi chú vị trí của endpoint và cổng MySQL cho bài thực hành. | 25/11/2026 | 25/11/2026 | [Amazon RDS](https://000005.awsfcaj.com/) |
-| T5 | Đọc ví dụ chuẩn bị dữ liệu huấn luyện và đánh giá kết quả phân loại. | 26/11/2026 | 26/11/2026 | [AI/ML](https://cloudjourney.awsfcaj.com/7-aimlservice/) |
-| T6 | Đối chiếu các hướng học của FCJ với công việc giám sát ứng dụng và kiểm thử. | 27/11/2026 | 27/11/2026 | [FCJ Workforce](https://cloudjourney.awsfcaj.com/8-fcjworkforce/) |
+<table class="study-week">
+<thead><tr><th scope="col">Thứ</th><th scope="col">Công việc</th><th scope="col">Từ ngày</th><th scope="col">Đến ngày</th><th scope="col">Nguồn tài liệu</th></tr></thead>
+<tbody>
+<tr><td rowspan="5">2–6</td><td>Tìm hiểu cách lưu dữ liệu gốc và dữ liệu đã xử lý trên S3.</td><td rowspan="5">23/11/2026</td><td rowspan="5">27/11/2026</td><td><a href="https://000035.awsfcaj.com/vi/">Data Lake on AWS</a></td></tr>
+<tr><td>Tìm hiểu cách sử dụng SQL để truy vấn dữ liệu trên S3.</td><td><a href="https://000106.awsfcaj.com/vi/">Amazon Athena</a></td></tr>
+<tr><td>Xem quy trình tạo biểu đồ và bảng điều khiển từ tập dữ liệu mẫu.</td><td><a href="https://000073.awsfcaj.com/vi/">Amazon QuickSight</a></td></tr>
+<tr><td>Đọc phần giới thiệu Amazon SageMaker trong lộ trình học máy.</td><td><a href="https://cloudjourney.awsfcaj.com/7-aimlservice/">AI/ML on AWS</a></td></tr>
+<tr><td>Tìm hiểu hướng học liên quan đến vận hành và kiểm thử ứng dụng.</td><td><a href="https://cloudjourney.awsfcaj.com/8-fcjworkforce/">FCJ Workforce</a></td></tr>
+</tbody>
+</table>
 
 ### Kết quả đạt được tuần 9
 
-Với cùng một tập tin nhắn, muốn đếm số tin trong ngày thì cần thời điểm nhận và mã tin để loại bản trùng. Muốn biết tin nào là khiếu nại thì còn cần ví dụ đã gắn nhãn để đánh giá dự đoán. Phần học máy của em dừng ở việc đọc ví dụ.
-
-Trong tuần này, nhóm bắt đầu xác định phạm vi và kiến trúc của **OmniInbox**. Khoảng [05/12](../1.10-week10/), em bắt đầu tìm hiểu dự án từ tình huống khách gửi tin nhưng nhân viên chưa thấy tin trong hộp thư.
-
-<details>
-<summary><strong>Tài liệu Cloud Journey liên quan</strong></summary>
-
-- **Dữ liệu và phân tích** · [Data lake](https://000035.awsfcaj.com/) · [S3 data lake](https://000070.awsfcaj.com/) · [Analytics](https://000072.awsfcaj.com/) · [QuickSight](https://000073.awsfcaj.com/) · [Data engineering](https://000105.awsfcaj.com/) · [Athena](https://000106.awsfcaj.com/) · [PostgreSQL I](https://000115.awsfcaj.com/) · [PostgreSQL II](https://000116.awsfcaj.com/)
-- **Trí tuệ nhân tạo và học máy** · [SageMaker & Immersion Day](https://000200.awsfcaj.com/)
-- **Chương trình** · [Hướng học, dự án và câu hỏi thường gặp](https://cloudjourney.awsfcaj.com/8-fcjworkforce/)
-
-</details>
+- Xác định được vai trò của các dịch vụ trong quy trình phân tích dữ liệu.
+  - **Amazon S3** lưu dữ liệu gốc và dữ liệu đã xử lý trong data lake.
+  - **Amazon Athena** hỗ trợ truy vấn dữ liệu trên S3 bằng SQL.
+  - **Amazon QuickSight** sử dụng tập dữ liệu để tạo biểu đồ và dashboard.
+- Phân biệt được hai bài toán khi liên hệ với dữ liệu tin nhắn.
+  - Thống kê số tin theo ngày cần thời điểm nhận và mã tin để tránh đếm trùng.
+  - Phân loại tin khiếu nại bằng học có giám sát cần dữ liệu đã gắn nhãn và tập dữ liệu để đánh giá kết quả.
+- **Tiến độ của nhóm** – Nhóm bắt đầu xác định phạm vi và kiến trúc của **OmniInbox**, hệ thống quản lý hội thoại đa kênh. Phần công việc cá nhân bắt đầu vào [tuần 10](../1.10-week10/).

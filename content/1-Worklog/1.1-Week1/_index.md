@@ -6,30 +6,31 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-**1 Oct – 2 Oct · Getting started with AWS and tracking costs**
+### Week 1 Objectives
 
-### Week 1 objectives
+- Create an AWS account and earn **$200 in AWS credits** through AWS Free Tier.
+- Navigate the AWS Management Console and learn how to track costs with AWS Budgets.
 
-Learn what to check before starting a lab and where to ask about an unexpected charge.
+### Tasks for the Week
 
-### Weekly tasks
+<table class="study-week">
+<thead><tr><th scope="col">Day</th><th scope="col">Task</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Reference</th></tr></thead>
+<tbody>
+<tr><td rowspan="4">Thu–Fri</td><td>Register for AWS, complete account verification and sign in to the AWS Management Console.</td><td rowspan="4">1 Oct 2026</td><td rowspan="4">2 Oct 2026</td><td><a href="https://000001.awsfcaj.com/">AWS Free Tier</a></td></tr>
+<tr><td>Complete the five activities to earn an additional $100 in AWS credits.</td><td><a href="https://000001.awsfcaj.com/">Explore AWS</a></td></tr>
+<tr><td>Set up a budget and a cost alert threshold.</td><td><a href="https://000007.awsfcaj.com/">AWS Budgets</a></td></tr>
+<tr><td>Review how to file an account or billing support case.</td><td><a href="https://000009.awsfcaj.com/">AWS Support</a></td></tr>
+</tbody>
+</table>
 
-*Reading and review dates are approximate.*
+### Week 1 Results
 
-| Day | Task | Start date | Completion date | Reference |
-| --- | --- | --- | --- | --- |
-| Thu | Read the account setup and verification guide and locate the Region selector in the console. | 1 Oct 2026 | 1 Oct 2026 | [AWS Free Tier](https://000001.awsfcaj.com/) |
-| Fri | Review an email budget alert and look up how to open a billing support case. | 2 Oct 2026 | 2 Oct 2026 | [AWS Budgets](https://000007.awsfcaj.com/) |
-
-### Week 1 results
-
-When looking for an EC2 instance, I need to check the account and Region first. In the wrong Region, an existing instance can appear to be missing.
-
-In the AWS Budgets example, the email tells me a threshold has been reached. I can then check the bill by service and use the [AWS Support guide](https://000009.awsfcaj.com/) if I need help with a charge.
-
-<details>
-<summary><strong>Related Cloud Journey workshops</strong></summary>
-
-- **Account and cost basics** · [AWS Free Tier](https://000001.awsfcaj.com/) · [AWS Budgets](https://000007.awsfcaj.com/) · [AWS Support](https://000009.awsfcaj.com/)
-
-</details>
+- Created and activated an AWS account and received **$100 in initial credits**.
+- Completed **all five Explore AWS activities** and earned **$100 more**, at $20 per activity.
+  - **AWS Budgets** – Created a budget and configured a cost alert.
+  - **Amazon EC2** – Launched a virtual machine.
+  - **Amazon RDS** – Created a relational database.
+  - **AWS Lambda** – Created and tested a Lambda function.
+  - **Amazon Bedrock** – Submitted a prompt in the playground and reviewed the model’s response.
+- Received **$200 in AWS credits** in total during the first week.
+- Learned to find services, select a Region in the console and locate credits in **Billing and Cost Management**.

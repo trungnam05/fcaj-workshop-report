@@ -6,36 +6,31 @@ chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-**2 Nov – 6 Nov · Protecting data and deploying applications**
+### Week 6 Objectives
 
-### Week 6 objectives
+- Distinguish credential storage, encryption key management and user authentication.
+- Follow the process of packaging and deploying an application on Amazon ECS.
 
-Understand how to keep credentials out of source code and locate failures during a release.
+### Tasks for the Week
 
-### Weekly tasks
+<table class="study-week">
+<thead><tr><th scope="col">Day</th><th scope="col">Task</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Reference</th></tr></thead>
+<tbody>
+<tr><td rowspan="5">Mon–Fri</td><td>Review how an application on Fargate accesses RDS credentials.</td><td rowspan="5">2 Nov 2026</td><td rowspan="5">6 Nov 2026</td><td><a href="https://000096.awsfcaj.com/">Secrets Manager</a></td></tr>
+<tr><td>Study how KMS keys protect objects stored in S3.</td><td><a href="https://000033.awsfcaj.com/">AWS KMS</a></td></tr>
+<tr><td>Review application sign-in with Cognito.</td><td><a href="https://000141.awsfcaj.com/">Amazon Cognito</a></td></tr>
+<tr><td>Review how to push an image to ECR, define a task and create an ECS service.</td><td><a href="https://000016.awsfcaj.com/">Amazon ECS</a></td></tr>
+<tr><td>Identify the stages that update the application after a code change.</td><td><a href="https://000017.awsfcaj.com/">CI/CD for ECS</a></td></tr>
+</tbody>
+</table>
 
-*Reading and review dates are approximate.*
+### Week 6 Results
 
-| Day | Task | Start date | Completion date | Reference |
-| --- | --- | --- | --- | --- |
-| Mon | Read how an application retrieves a database password at runtime and compare this with the role of a KMS key. | 2 Nov 2026 | 2 Nov 2026 | [Secrets Manager](https://000096.awsfcaj.com/) |
-| Tue | Review policy conditions and the permissions boundary on an IAM role. | 3 Nov 2026 | 3 Nov 2026 | [IAM conditions](https://000044.awsfcaj.com/) |
-| Wed | Review how an application authenticates users before granting access to data. | 4 Nov 2026 | 4 Nov 2026 | [Cognito](https://000141.awsfcaj.com/) |
-| Thu | Follow the Docker packaging example and see how ECS runs a task from an image. | 5 Nov 2026 | 5 Nov 2026 | [ECS](https://000016.awsfcaj.com/) |
-| Fri | Follow a change from source through the build and deployment stages. | 6 Nov 2026 | 6 Nov 2026 | [CodePipeline](https://000017.awsfcaj.com/) |
-
-### Week 6 results
-
-The database password lets the application sign in. An encryption key protects the stored secret. In the example, I paid particular attention to which secrets the application role could retrieve.
-
-If packaging fails, I would check the build log first. If the ECS task starts but cannot connect to the database, I would check the runtime settings and permission to retrieve credentials.
-
-<details>
-<summary><strong>Related Cloud Journey workshops</strong></summary>
-
-- **Access** · [IAM Identity Center](https://000012.awsfcaj.com/) · [IAM boundaries](https://000030.awsfcaj.com/) · [IAM conditions](https://000044.awsfcaj.com/) · [Security Hub](https://000018.awsfcaj.com/) · [S3 endpoints](https://000111.awsfcaj.com/) · [Cognito](https://000141.awsfcaj.com/)
-- **Protecting data and apps** · [WAF](https://000026.awsfcaj.com/) · [KMS](https://000033.awsfcaj.com/) · [Macie](https://000090.awsfcaj.com/) · [Secrets Manager](https://000096.awsfcaj.com/) · [Firewall Manager](https://000097.awsfcaj.com/) · [GuardDuty](https://000098.awsfcaj.com/) · [EC2 Image Builder](https://000099.awsfcaj.com/) · [S3 security](https://000069.awsfcaj.com/)
-- **Packaging and delivery** · [Docker](https://000015.awsfcaj.com/) · [ECS](https://000016.awsfcaj.com/) · [ECS & CDK](https://000118.awsfcaj.com/) · [CodePipeline](https://000017.awsfcaj.com/) · [Continuous deployment](https://000023.awsfcaj.com/) · [DevOps](https://000152.awsfcaj.com/)
-- **Storage and workflows** · [Storage Gateway](https://000024.awsfcaj.com/) · [FSx](https://000025.awsfcaj.com/) · [DynamoDB](https://000039.awsfcaj.com/) · [Step Functions](https://000047.awsfcaj.com/) · [Storage performance](https://000068.awsfcaj.com/)
-
-</details>
+- Distinguished the roles of three services in the security workshops.
+  - **Secrets Manager** stores the credentials an application needs to connect to RDS.
+  - **AWS KMS** manages encryption keys, including keys used to protect files in S3.
+  - **Amazon Cognito** handles sign-up and sign-in for application users.
+- Outlined the deployment of a Docker application on **Amazon ECS**.
+  - Push the container image to Amazon ECR and reference it in a task definition.
+  - ECS uses the task definition to launch tasks. An ECS service maintains the desired task count.
+- Identified when to check the CI/CD build log and when to inspect the logs of a newly started ECS task.

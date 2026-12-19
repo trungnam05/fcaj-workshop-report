@@ -6,36 +6,31 @@ chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-**02/11 – 06/11 · Bảo mật dữ liệu và triển khai ứng dụng**
-
 ### Mục tiêu tuần 6
 
-Tìm hiểu cách giữ thông tin đăng nhập ngoài mã nguồn và xác định bước gặp lỗi khi triển khai một phiên bản mới.
+- Phân biệt cách bảo vệ thông tin đăng nhập, quản lý khóa mã hóa và xác thực người dùng.
+- Tìm hiểu quy trình đóng gói và triển khai ứng dụng trên Amazon ECS.
 
-### Công việc trong tuần
+### Các công việc cần triển khai trong tuần này
 
-*Ngày đọc và ôn tập được ước lượng theo tuần.*
-
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
-| --- | --- | --- | --- | --- |
-| T2 | Đọc ví dụ ứng dụng lấy mật khẩu cơ sở dữ liệu khi chạy. So sánh với vai trò của khóa mã hóa trong AWS KMS. | 02/11/2026 | 02/11/2026 | [Secrets Manager](https://000096.awsfcaj.com/) |
-| T3 | Xem điều kiện trong policy và giới hạn quyền của một IAM role. | 03/11/2026 | 03/11/2026 | [IAM conditions](https://000044.awsfcaj.com/) |
-| T4 | Tìm hiểu bước xác thực người dùng trước khi ứng dụng cho phép truy cập dữ liệu. | 04/11/2026 | 04/11/2026 | [Cognito](https://000141.awsfcaj.com/) |
-| T5 | Đọc cách đóng gói ứng dụng bằng Docker và chạy tác vụ từ image trên ECS. | 05/11/2026 | 05/11/2026 | [ECS](https://000016.awsfcaj.com/) |
-| T6 | Lần theo một thay đổi từ mã nguồn qua bước build đến lúc triển khai. | 06/11/2026 | 06/11/2026 | [CodePipeline](https://000017.awsfcaj.com/) |
+<table class="study-week">
+<thead><tr><th scope="col">Thứ</th><th scope="col">Công việc</th><th scope="col">Từ ngày</th><th scope="col">Đến ngày</th><th scope="col">Nguồn tài liệu</th></tr></thead>
+<tbody>
+<tr><td rowspan="5">2–6</td><td>Đọc ví dụ quản lý thông tin đăng nhập RDS cho ứng dụng chạy trên Fargate.</td><td rowspan="5">02/11/2026</td><td rowspan="5">06/11/2026</td><td><a href="https://000096.awsfcaj.com/">Secrets Manager</a></td></tr>
+<tr><td>Tìm hiểu cách sử dụng khóa KMS để mã hóa đối tượng S3.</td><td><a href="https://000033.awsfcaj.com/vi/">AWS KMS</a></td></tr>
+<tr><td>Tìm hiểu cách ứng dụng xác thực người dùng với Cognito.</td><td><a href="https://000141.awsfcaj.com/vi/">Amazon Cognito</a></td></tr>
+<tr><td>Xem quy trình đưa image lên ECR, khai báo tác vụ và tạo ECS service.</td><td><a href="https://000016.awsfcaj.com/">Amazon ECS</a></td></tr>
+<tr><td>Xác định các bước trong quy trình cập nhật ứng dụng khi mã nguồn thay đổi.</td><td><a href="https://000017.awsfcaj.com/vi/">CI/CD for ECS</a></td></tr>
+</tbody>
+</table>
 
 ### Kết quả đạt được tuần 6
 
-Mật khẩu mà ứng dụng dùng để kết nối cơ sở dữ liệu và khóa dùng để mã hóa mật khẩu có hai mục đích khác nhau. Khi đọc ví dụ, em chú ý xem ứng dụng được phép đọc những thông tin nào.
-
-Nếu pipeline dừng ở bước đóng gói, em sẽ xem log build trước. Nếu tác vụ ECS đã chạy nhưng ứng dụng chưa kết nối được cơ sở dữ liệu, em sẽ kiểm tra cấu hình lúc chạy và quyền đọc thông tin đăng nhập.
-
-<details>
-<summary><strong>Tài liệu Cloud Journey liên quan</strong></summary>
-
-- **Phân quyền** · [IAM Identity Center](https://000012.awsfcaj.com/) · [IAM boundaries](https://000030.awsfcaj.com/) · [IAM conditions](https://000044.awsfcaj.com/) · [Security Hub](https://000018.awsfcaj.com/) · [S3 endpoints](https://000111.awsfcaj.com/) · [Cognito](https://000141.awsfcaj.com/)
-- **Bảo vệ dữ liệu và ứng dụng** · [WAF](https://000026.awsfcaj.com/) · [KMS](https://000033.awsfcaj.com/) · [Macie](https://000090.awsfcaj.com/) · [Secrets Manager](https://000096.awsfcaj.com/) · [Firewall Manager](https://000097.awsfcaj.com/) · [GuardDuty](https://000098.awsfcaj.com/) · [EC2 Image Builder](https://000099.awsfcaj.com/) · [S3 security](https://000069.awsfcaj.com/)
-- **Đóng gói và triển khai** · [Docker](https://000015.awsfcaj.com/) · [ECS](https://000016.awsfcaj.com/) · [ECS & CDK](https://000118.awsfcaj.com/) · [CodePipeline](https://000017.awsfcaj.com/) · [Continuous deployment](https://000023.awsfcaj.com/) · [DevOps](https://000152.awsfcaj.com/)
-- **Lưu trữ và xử lý** · [Storage Gateway](https://000024.awsfcaj.com/) · [FSx](https://000025.awsfcaj.com/) · [DynamoDB](https://000039.awsfcaj.com/) · [Step Functions](https://000047.awsfcaj.com/) · [Storage performance](https://000068.awsfcaj.com/)
-
-</details>
+- Phân biệt được phạm vi sử dụng của ba dịch vụ trong các bài bảo mật.
+  - **Secrets Manager** lưu thông tin đăng nhập mà ứng dụng cần để kết nối với RDS.
+  - **AWS KMS** quản lý khóa dùng để mã hóa dữ liệu, chẳng hạn tệp lưu trên S3.
+  - **Amazon Cognito** xử lý việc đăng ký và đăng nhập của người dùng ứng dụng.
+- Mô tả được quy trình đưa một ứng dụng đóng gói bằng Docker lên **Amazon ECS**.
+  - Đẩy container image lên Amazon ECR và khai báo image trong task definition.
+  - ECS sử dụng task definition để chạy tác vụ. ECS service duy trì số tác vụ theo cấu hình.
+- Xác định được vị trí cần xem log khi quy trình CI/CD gặp lỗi ở bước đóng gói hoặc khi tác vụ mới khởi động trên ECS.

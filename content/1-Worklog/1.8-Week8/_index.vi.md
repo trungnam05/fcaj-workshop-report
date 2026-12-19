@@ -6,39 +6,32 @@ chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-**16/11 – 20/11 · Giám sát ứng dụng chat và quản lý hạ tầng**
-
 ### Mục tiêu tuần 8
 
-Tìm cách kiểm tra riêng việc tải lịch sử và nhận tin mới. So sánh cách triển khai và theo dõi chi phí của một ứng dụng.
+- Tìm hiểu kiến trúc của ứng dụng chat serverless trong First Cloud Journey.
+- Phân biệt công cụ giám sát ứng dụng, phân tích chi phí và di chuyển cơ sở dữ liệu.
 
-### Công việc trong tuần
+### Các công việc cần triển khai trong tuần này
 
-*Ngày đọc và ôn tập được ước lượng theo tuần.*
-
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
-| --- | --- | --- | --- | --- |
-| T2 | Xem cách dùng log và dấu vết truy vấn để theo dõi một yêu cầu qua nhiều dịch vụ. | 16/11/2026 | 16/11/2026 | [CloudWatch & X-Ray](https://000085.awsfcaj.com/) |
-| T3 | So sánh thao tác mở lịch sử hội thoại với việc nhận tin mới qua WebSocket. | 17/11/2026 | 17/11/2026 | [Serverless chat](https://000117.awsfcaj.com/) |
-| T4 | Đọc ví dụ phân tích chi phí theo dịch vụ và số giờ sử dụng. | 18/11/2026 | 18/11/2026 | [Glue & Athena](https://000040.awsfcaj.com/) |
-| T5 | So sánh việc chuyển máy ảo và chuyển cơ sở dữ liệu. Xem cách kiểm tra dữ liệu sau khi chuyển. | 19/11/2026 | 19/11/2026 | [DMS & SCT](https://000043.awsfcaj.com/) |
-| T6 | Đối chiếu cấu hình trên Console với ví dụ CloudFormation và CDK. Xem thêm cách triển khai container trên ECS. | 20/11/2026 | 20/11/2026 | [AWS CDK](https://000038.awsfcaj.com/) |
+<table class="study-week">
+<thead><tr><th scope="col">Thứ</th><th scope="col">Công việc</th><th scope="col">Từ ngày</th><th scope="col">Đến ngày</th><th scope="col">Nguồn tài liệu</th></tr></thead>
+<tbody>
+<tr><td rowspan="5">2–6</td><td>Đọc sơ đồ từ lúc người dùng tải trang, đăng nhập đến khi truy cập hội thoại.</td><td rowspan="5">16/11/2026</td><td rowspan="5">20/11/2026</td><td><a href="https://000117.awsfcaj.com/">Serverless chat</a></td></tr>
+<tr><td>Đối chiếu thông tin trong log, chỉ số theo thời gian và dấu vết của một yêu cầu.</td><td><a href="https://000085.awsfcaj.com/">CloudWatch &amp; X-Ray</a></td></tr>
+<tr><td>Tìm hiểu quy trình phân tích báo cáo chi phí và mức sử dụng tài nguyên.</td><td><a href="https://000040.awsfcaj.com/vi/">Glue &amp; Athena</a></td></tr>
+<tr><td>Tìm hiểu trường hợp di chuyển một máy ảo lên AWS.</td><td><a href="https://000014.awsfcaj.com/vi/">VM Import/Export</a></td></tr>
+<tr><td>Phân biệt chuyển đổi lược đồ và di chuyển dữ liệu giữa hai hệ quản trị cơ sở dữ liệu.</td><td><a href="https://000043.awsfcaj.com/vi/">AWS SCT &amp; DMS</a></td></tr>
+</tbody>
+</table>
 
 ### Kết quả đạt được tuần 8
 
-Một trang chat vẫn có thể tải được lịch sử dù kết nối nhận tin mới đã ngắt. Vì vậy, em tách thành hai lần kiểm tra. Đầu tiên, mở hội thoại để xem các tin đã lưu. Sau đó, giữ nguyên cửa sổ và gửi một tin mới từ phía bên kia.
-
-Với bài chuyển dữ liệu, ngoài số bản ghi ở hai phía, em còn muốn đọc lại một đơn hàng từ ứng dụng. Còn với CDK, em có thể đối chiếu cấu hình giữa hai môi trường ngay trong mã nguồn. Tuần này em tìm hiểu các ví dụ qua tài liệu.
-
-<details>
-<summary><strong>Tài liệu Cloud Journey liên quan</strong></summary>
-
-- **Di chuyển và khôi phục** · [VM Import/Export](https://000014.awsfcaj.com/) · [DMS & SCT](https://000043.awsfcaj.com/) · [Elastic Disaster Recovery](https://000100.awsfcaj.com/)
-- **Hạ tầng dưới dạng mã** · [CloudFormation](https://000037.awsfcaj.com/) · [CDK](https://000038.awsfcaj.com/) · [Advanced CDK](https://000076.awsfcaj.com/) · [IaC](https://000102.awsfcaj.com/) · [AWS Toolkit for VS Code](https://000087.awsfcaj.com/)
-- **Dự phòng máy chủ** · [EBS Multi-Attach](https://100000.awsfcaj.com/) · [EBS & SSM](https://100001.awsfcaj.com/) · [Windows clustering](https://100002.awsfcaj.com/) · [SQL Server 2019](https://100003.awsfcaj.com/) · [SQL Server 2022](https://100004.awsfcaj.com/)
-- **Chi phí** · [Savings Plans & RI](https://000042.awsfcaj.com/) · [Cost analysis](https://000034.awsfcaj.com/) · [Glue & Athena](https://000040.awsfcaj.com/)
-- **Quản lý tài liệu** · [CRUD](https://000133.awsfcaj.com/) · [Amplify](https://000134.awsfcaj.com/) · [API Gateway](https://000135.awsfcaj.com/) · [SAM](https://000136.awsfcaj.com/) · [CloudFront](https://000137.awsfcaj.com/) · [Search](https://000138.awsfcaj.com/) · [DevOps](https://000139.awsfcaj.com/) · [Quản lý tài liệu](https://000140.awsfcaj.com/)
-- **Ứng dụng web** · [Serverless APIs](https://000066.awsfcaj.com/) · [Serverless chat](https://000117.awsfcaj.com/) · [Elastic Beanstalk](https://000112.awsfcaj.com/) · [CDK Pipelines](https://000113.awsfcaj.com/) · [WordPress](https://000021.awsfcaj.com/) · [WordPress & EC2](https://000091.awsfcaj.com/)
-- **Container** · [Lightsail](https://000046.awsfcaj.com/) · [ECS & Fargate](https://000067.awsfcaj.com/) · [CDK](https://000118.awsfcaj.com/) · [DevOps](https://000152.awsfcaj.com/) · [Kubernetes](https://000126.awsfcaj.com/) · [EKS Blueprints](https://000065.awsfcaj.com/) · [EKS CI/CD](https://000062.awsfcaj.com/) · [OpenShift](https://000071.awsfcaj.com/)
-
-</details>
+- Xác định được các thành phần trong bài **Serverless Chat**.
+  - CloudFront phân phối giao diện từ bucket S3 riêng tư. Cognito quản lý người dùng và xác thực đăng nhập.
+  - API Gateway tiếp nhận yêu cầu từ trình duyệt. Lambda xử lý yêu cầu và truy cập dữ liệu hội thoại trong DynamoDB.
+- Phân biệt được ba nguồn thông tin khi kiểm tra một yêu cầu gặp lỗi.
+  - **CloudWatch Metrics** cho biết thời điểm và mức độ biến động của chỉ số.
+  - **CloudWatch Logs** lưu thông tin chi tiết của từng lần xử lý.
+  - **AWS X-Ray** thể hiện các bước mà yêu cầu đã đi qua và thời gian của từng bước.
+- Nắm được cách sử dụng **AWS Glue** để mô tả dữ liệu báo cáo và **Amazon Athena** để truy vấn chi phí theo dịch vụ.
+- Phân biệt được việc chuyển máy ảo bằng VM Import/Export với chuyển cơ sở dữ liệu. Trong bài chuyển đổi cơ sở dữ liệu, SCT hỗ trợ chuyển lược đồ và DMS di chuyển bản ghi.
