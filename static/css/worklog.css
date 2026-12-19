@@ -1,0 +1,13 @@
+body[data-url*="/1-worklog/"] #body-inner { overflow-wrap: anywhere; }
+body[data-url*="/1-worklog/"] #body-inner td { vertical-align: top; }
+body[data-url*="/1-worklog/"] #body-inner td a { word-break: normal; }
+body[data-url*="/1-worklog/"] #body-inner table:first-of-type td:nth-child(3),
+body[data-url*="/1-worklog/"] #body-inner table:first-of-type td:nth-child(4) { white-space: nowrap; }
+body[data-url*="/1-worklog/"] #body-inner summary { cursor: pointer; color: var(--MAIN-LINK-color); }
+body[data-url*="/1-worklog/"] #body-inner details { margin: 1.5rem 0; }
+body[data-url*="/1-worklog/"] #body-inner :is(td,th) { text-align: left; line-height: 1.5; }
+@media (max-width: 1050px) {
+  body[data-url*="/1-worklog/"] #body-inner table { display: block; overflow-x: auto; }
+  body[data-url*="/1-worklog/"] #body-inner table:first-of-type td:nth-child(2) { min-width: 17rem; }
+  body[data-url*="/1-worklog/"] #body-inner table:first-of-type td:last-child { min-width: 7.5rem; }
+}
