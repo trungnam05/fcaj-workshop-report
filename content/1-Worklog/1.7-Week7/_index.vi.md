@@ -8,8 +8,8 @@ pre: " <b> 1.7. </b> "
 
 ### Mục tiêu tuần 7
 
-- Tìm hiểu cách giao diện Book Store gọi API Gateway và Lambda.
-- Phân tích quá trình tiếp nhận, thông báo và xử lý đơn hàng.
+- Tìm hiểu cách ứng dụng Book Store gửi yêu cầu đến Lambda qua API Gateway.
+- Nắm được vai trò của Amazon SQS và Amazon SNS trong quá trình xử lý đơn hàng và gửi thông báo.
 
 ### Các công việc cần triển khai trong tuần này
 

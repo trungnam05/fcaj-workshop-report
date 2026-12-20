@@ -8,7 +8,7 @@ pre: " <b> 1.1. </b> "
 
 ### Mục tiêu tuần 1
 
-- Tạo tài khoản AWS và nhận đủ **200 USD AWS Credits** qua chương trình AWS Free Tier.
+- Tìm hiểu cách đăng ký tài khoản AWS và nhận **200 USD AWS Credits** qua chương trình AWS Free Tier.
 - Làm quen với AWS Management Console và cách theo dõi chi phí bằng AWS Budgets.
 
 ### Các công việc cần triển khai trong tuần này

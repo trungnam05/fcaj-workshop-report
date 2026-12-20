@@ -8,8 +8,8 @@ pre: " <b> 1.2. </b> "
 
 ### Mục tiêu tuần 2
 
-- Phân biệt các thành phần của AWS Identity and Access Management (IAM).
-- Xác định thông tin cần chuẩn bị khi khởi tạo EC2 và cấp quyền cho ứng dụng trên máy.
+- Làm quen với các thành phần chính của AWS Identity and Access Management (IAM).
+- Nắm được cách khởi tạo EC2 instance và cấp quyền cho ứng dụng chạy trên EC2 bằng IAM Role.
 
 ### Các công việc cần triển khai trong tuần này
 

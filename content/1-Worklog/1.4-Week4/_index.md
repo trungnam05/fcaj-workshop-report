@@ -8,8 +8,8 @@ pre: " <b> 1.4. </b> "
 
 ### Week 4 Objectives
 
-- Understand how to distribute requests and adjust EC2 capacity as traffic changes.
-- Interpret CloudWatch metrics and study scheduled EC2 operations with Lambda.
+- Explore how to distribute requests and adjust the number of EC2 instances as traffic changes.
+- Get familiar with CloudWatch metrics and learn how to use Lambda to start and stop EC2 instances on a schedule.
 
 ### Tasks for the Week
 

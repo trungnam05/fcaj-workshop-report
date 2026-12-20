@@ -8,8 +8,8 @@ pre: " <b> 1.8. </b> "
 
 ### Mục tiêu tuần 8
 
-- Tìm hiểu kiến trúc của ứng dụng chat serverless trong First Cloud Journey.
-- Tìm hiểu cách kết hợp CloudWatch và X-Ray để xác định nguyên nhân một yêu cầu bị chậm.
+- Làm quen với kiến trúc ứng dụng chat serverless trong First Cloud Journey.
+- Tìm hiểu cách kết hợp CloudWatch và X-Ray để tìm nguyên nhân khiến yêu cầu phản hồi chậm.
 
 ### Các công việc cần triển khai trong tuần này
 

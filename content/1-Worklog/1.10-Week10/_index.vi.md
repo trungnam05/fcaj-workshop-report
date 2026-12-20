@@ -8,8 +8,8 @@ pre: " <b> 1.10. </b> "
 
 ### Mục tiêu tuần 10
 
-- Thử kết nối đến Amazon EC2 từ PowerShell và xác định nguyên nhân khi SSH từ chối khóa.
-- Tìm hiểu cách nhân viên tiếp nhận và xử lý hội thoại trên OmniInbox.
+- Tìm hiểu cách kết nối SSH đến Amazon EC2 từ PowerShell và xử lý lỗi khi SSH từ chối khóa.
+- Làm quen với quy trình tiếp nhận và xử lý hội thoại trên OmniInbox.
 
 ### Các công việc cần triển khai trong tuần này
 

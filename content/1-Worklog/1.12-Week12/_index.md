@@ -8,8 +8,8 @@ pre: " <b> 1.12. </b> "
 
 ### Week 12 Objectives
 
-- Compare message flow test results with application logs and alarm emails.
-- Compile performance measurements and prepare the assigned sections of the team workshop.
+- Understand how to verify message flows against application logs, CloudWatch alarm history and SNS emails.
+- Learn how to summarise REST and WebSocket performance measurements for the OmniInbox workshop.
 
 ### Weekly Tasks
 

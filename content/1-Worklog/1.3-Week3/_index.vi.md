@@ -8,8 +8,8 @@ pre: " <b> 1.3. </b> "
 
 ### Mục tiêu tuần 3
 
-- Xác định đường đi của lưu lượng mạng trong Amazon VPC.
-- Phân biệt kết nối quản trị máy chủ với kết nối từ ứng dụng đến MySQL.
+- Tìm hiểu cách lưu lượng mạng đi qua các subnet trong Amazon VPC.
+- Nắm được cách kết nối SSH đến EC2 và cách ứng dụng trên EC2 truy cập MySQL trên Amazon RDS.
 
 ### Các công việc cần triển khai trong tuần này
 

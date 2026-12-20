@@ -8,8 +8,8 @@ pre: " <b> 1.3. </b> "
 
 ### Week 3 Objectives
 
-- Trace traffic through an Amazon VPC.
-- Distinguish administrative access to a server from application access to MySQL.
+- Explore how network traffic flows between subnets in an Amazon VPC.
+- Understand how to connect to EC2 over SSH and how an application on EC2 accesses MySQL on Amazon RDS.
 
 ### Tasks for the Week
 

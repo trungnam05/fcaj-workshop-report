@@ -8,8 +8,8 @@ pre: " <b> 1.5. </b> "
 
 ### Week 5 Objectives
 
-- Trace how CloudFront delivers static content from Amazon S3.
-- Explore how key selection affects DynamoDB queries.
+- Explore how CloudFront delivers static content from Amazon S3.
+- Understand how to choose DynamoDB keys based on query patterns.
 
 ### Tasks for the Week
 

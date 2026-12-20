@@ -9,7 +9,7 @@ pre: " <b> 1.5. </b> "
 ### Mục tiêu tuần 5
 
 - Tìm hiểu cách phân phối nội dung tĩnh từ Amazon S3 qua CloudFront.
-- Tìm hiểu cách chọn khóa cho các truy vấn DynamoDB.
+- Nắm được cách chọn khóa phù hợp với nhu cầu truy vấn trong DynamoDB.
 
 ### Các công việc cần triển khai trong tuần này
 

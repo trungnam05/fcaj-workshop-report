@@ -8,8 +8,8 @@ pre: " <b> 1.9. </b> "
 
 ### Mục tiêu tuần 9
 
-- Tìm hiểu cách lưu trữ, truy vấn và trực quan hóa dữ liệu trên AWS.
-- Tìm hiểu cách đếm tin nhắn khi cùng một sự kiện được gửi lại.
+- Làm quen với cách lưu dữ liệu trên S3, truy vấn bằng Athena và tạo biểu đồ bằng QuickSight.
+- Nắm được cách đếm tin nhắn theo messageId để tránh đếm trùng khi một sự kiện được gửi lại.
 
 ### Các công việc cần triển khai trong tuần này
 

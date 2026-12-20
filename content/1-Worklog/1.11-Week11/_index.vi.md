@@ -8,8 +8,8 @@ pre: " <b> 1.11. </b> "
 
 ### Mục tiêu tuần 11
 
-- Theo dõi lỗi của hàm Lambda chuẩn hóa tin nhắn bằng CloudWatch và SNS.
-- Khắc phục lỗi SSH và chạy ứng dụng Node.js trên EC2 với cơ sở dữ liệu MySQL.
+- Nắm được cách dùng CloudWatch để theo dõi lỗi của hàm Lambda chuẩn hóa tin nhắn và nhận cảnh báo qua SNS.
+- Tìm hiểu cách khắc phục lỗi SSH và kết nối ứng dụng Node.js trên EC2 với MySQL trên Amazon RDS.
 
 ### Các công việc cần triển khai trong tuần này
 

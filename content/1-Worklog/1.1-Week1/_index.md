@@ -8,8 +8,8 @@ pre: " <b> 1.1. </b> "
 
 ### Week 1 Objectives
 
-- Create an AWS account and earn **$200 in AWS credits** through AWS Free Tier.
-- Navigate the AWS Management Console and learn how to track costs with AWS Budgets.
+- Learn how to create an AWS account and earn **$200 in AWS credits** through AWS Free Tier.
+- Get familiar with the AWS Management Console and learn how to track costs with AWS Budgets.
 
 ### Tasks for the Week
 

@@ -8,8 +8,8 @@ pre: " <b> 1.9. </b> "
 
 ### Week 9 Objectives
 
-- Study how AWS services store, query and visualise data.
-- Study how to count messages when an event is delivered more than once.
+- Get familiar with storing data in S3, querying it with Athena and visualising it in QuickSight.
+- Understand how to count distinct message IDs when an event is delivered more than once.
 
 ### Tasks for the Week
 

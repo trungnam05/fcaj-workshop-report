@@ -8,8 +8,8 @@ pre: " <b> 1.12. </b> "
 
 ### Mục tiêu tuần 12
 
-- Đối chiếu kết quả kiểm thử luồng tin nhắn với log ứng dụng và email cảnh báo.
-- Tổng hợp số liệu hiệu năng và hoàn thiện các phần phụ trách trong workshop của nhóm.
+- Nắm được cách kiểm tra luồng tin nhắn và đối chiếu kết quả với log ứng dụng, lịch sử cảnh báo CloudWatch và email SNS.
+- Nắm được cách tổng hợp số liệu hiệu năng REST và WebSocket để trình bày kết quả kiểm thử OmniInbox trong workshop.
 
 ### Công việc trong tuần
 

@@ -8,8 +8,8 @@ pre: " <b> 1.10. </b> "
 
 ### Week 10 Objectives
 
-- Attempt an EC2 connection from PowerShell and diagnose why SSH rejects the key.
-- Understand how agents receive and manage conversations in OmniInbox.
+- Learn how to connect to Amazon EC2 over SSH from PowerShell and troubleshoot rejected keys.
+- Get familiar with how agents receive and manage conversations in OmniInbox.
 
 ### Tasks for the Week
 

@@ -8,8 +8,8 @@ pre: " <b> 1.11. </b> "
 
 ### Week 11 Objectives
 
-- Monitor message normalizer failures with CloudWatch and SNS.
-- Resolve the SSH issue and run the Node.js application on EC2 with MySQL.
+- Understand how to monitor message normalizer errors in CloudWatch and receive alerts through SNS.
+- Learn how to troubleshoot SSH and connect a Node.js application on EC2 to MySQL on Amazon RDS.
 
 ### Tasks for the Week
 

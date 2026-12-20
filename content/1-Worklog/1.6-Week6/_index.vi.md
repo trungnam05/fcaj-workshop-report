@@ -8,8 +8,8 @@ pre: " <b> 1.6. </b> "
 
 ### Mục tiêu tuần 6
 
-- Phân biệt cách bảo vệ thông tin đăng nhập, quản lý khóa mã hóa và xác thực người dùng.
-- Tìm hiểu cách Amazon Cognito xác thực người dùng ứng dụng web.
+- Tìm hiểu cách lưu thông tin đăng nhập bằng AWS Secrets Manager và quản lý khóa mã hóa bằng AWS KMS.
+- Nắm được cách Amazon Cognito xác thực người dùng ứng dụng web.
 
 ### Các công việc cần triển khai trong tuần này
 

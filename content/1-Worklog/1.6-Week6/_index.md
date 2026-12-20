@@ -8,8 +8,8 @@ pre: " <b> 1.6. </b> "
 
 ### Week 6 Objectives
 
-- Distinguish credential storage, encryption key management and user authentication.
-- Study how Amazon Cognito authenticates web application users.
+- Learn how to store credentials in AWS Secrets Manager and manage encryption keys with AWS KMS.
+- Understand how Amazon Cognito authenticates web application users.
 
 ### Tasks for the Week
 

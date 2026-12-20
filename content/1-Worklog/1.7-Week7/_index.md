@@ -8,8 +8,8 @@ pre: " <b> 1.7. </b> "
 
 ### Week 7 Objectives
 
-- Trace requests from the Book Store interface to API Gateway and Lambda.
-- Identify how the application accepts orders, notifies the administrator and records completed orders.
+- Explore how the Book Store application sends requests to Lambda through API Gateway.
+- Understand how Amazon SQS and Amazon SNS support order processing and notifications.
 
 ### Tasks for the Week
 

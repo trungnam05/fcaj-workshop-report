@@ -8,8 +8,8 @@ pre: " <b> 1.4. </b> "
 
 ### Mục tiêu tuần 4
 
-- Tìm hiểu cách phân phối yêu cầu và điều chỉnh số máy EC2 theo tải.
-- Đọc số liệu giám sát trên CloudWatch và tìm hiểu cách dùng Lambda để điều khiển lịch chạy EC2.
+- Tìm hiểu cách phân phối yêu cầu và điều chỉnh số lượng EC2 instance theo tải.
+- Làm quen với các chỉ số trên CloudWatch và cách dùng Lambda để bật, tắt EC2 theo lịch.
 
 ### Các công việc cần triển khai trong tuần này
 

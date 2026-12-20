@@ -8,8 +8,8 @@ pre: " <b> 1.8. </b> "
 
 ### Week 8 Objectives
 
-- Study the architecture of the First Cloud Journey serverless chat application.
-- Explore how CloudWatch and X-Ray help identify slow requests.
+- Get familiar with the architecture of the First Cloud Journey serverless chat application.
+- Explore how CloudWatch and X-Ray help explain slow responses.
 
 ### Tasks for the Week
 

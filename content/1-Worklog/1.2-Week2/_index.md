@@ -8,8 +8,8 @@ pre: " <b> 1.2. </b> "
 
 ### Week 2 Objectives
 
-- Distinguish the main components of AWS Identity and Access Management (IAM).
-- Identify the settings needed to launch an instance and grant access to an application running on EC2.
+- Get familiar with the main components of AWS Identity and Access Management (IAM).
+- Learn how to launch an EC2 instance and use an IAM role to grant permissions to an application running on it.
 
 ### Tasks for the Week
 
