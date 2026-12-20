@@ -13,15 +13,13 @@ pre: " <b> 1.7. </b> "
 
 ### Tasks for the Week
 
-| Day | Task | Start date | Completion date | Reference |
+| Day | Task | Planned start | Planned finish | Reference |
 | --- | --- | --- | --- | --- |
-| Mon | Review the example of Lambda processing an S3 event and writing to DynamoDB. | 9 Nov 2026 | 9 Nov 2026 | [Lambda & DynamoDB](https://000078.awsfcaj.com/) |
-| Tue | Trace how the frontend calls an API to access data through Lambda. | 10 Nov 2026 | 10 Nov 2026 | [API Gateway](https://000079.awsfcaj.com/) |
-| Wed | Review how a deployment template describes serverless resources. | 11 Nov 2026 | 11 Nov 2026 | [AWS SAM](https://000080.awsfcaj.com/) |
-| Thu | Follow checkout and order handling in Book Store. | 12 Nov 2026 | 12 Nov 2026 | [SQS & SNS](https://000083.awsfcaj.com/) |
-| Fri | Review Lambda logs and distributed request tracing. | 13 Nov 2026 | 13 Nov 2026 | [CloudWatch & X-Ray](https://000085.awsfcaj.com/) |
-
-*The daily dates are estimates based on the weekly study schedule.*
+| Mon | - Explore AWS Lambda through a file processing example<br> + S3 object creation events<br> + Lambda event data<br> + Store the result in DynamoDB | 9 Nov 2026 | 9 Nov 2026 | [Lambda & DynamoDB](https://000078.awsfcaj.com/) |
+| Tue | - Study Amazon API Gateway<br> + Resources and HTTP methods<br> + Lambda integration<br>- Trace a request from the frontend to DynamoDB | 10 Nov 2026 | 10 Nov 2026 | [API Gateway](https://000079.awsfcaj.com/) |
+| Wed | - Study how Book Store accepts orders<br> + POST /books/order request<br> + Queue the order in SQS<br> + Publish a new order notification through SNS | 11 Nov 2026 | 11 Nov 2026 | [SQS & SNS](https://000083.awsfcaj.com/) |
+| Thu | - Trace how pending orders are processed<br> + Load orders with GET /books/order<br> + Save the processed order in DynamoDB<br> + Delete the corresponding SQS message | 12 Nov 2026 | 12 Nov 2026 | [SQS & SNS](https://000083.awsfcaj.com/) |
+| Fri | - Study serverless request monitoring<br> + Logs for each Lambda invocation<br> + Time spent in each step on an AWS X-Ray trace | 13 Nov 2026 | 13 Nov 2026 | [CloudWatch & X-Ray](https://000085.awsfcaj.com/) |
 
 ### Week 7 Results
 

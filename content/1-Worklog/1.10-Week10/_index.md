@@ -13,17 +13,13 @@ pre: " <b> 1.10. </b> "
 
 ### Tasks for the Week
 
-| Day | Task | Start date | Completion date | Reference |
+| Day | Task | Planned start | Planned finish | Reference |
 | --- | --- | --- | --- | --- |
-| Mon | Summarise how to track account spending during lab work. | 30 Nov 2026 | 30 Nov 2026 | [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) |
-| Tue | Organise notes on AWS support channels for troubleshooting labs. | 1 Dec 2026 | 1 Dec 2026 | [AWS Support](https://docs.aws.amazon.com/awssupport/latest/user/getting-started.html) |
-| Wed | Review how to read IAM permissions when a resource operation is denied. | 2 Dec 2026 | 2 Dec 2026 | [IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/troubleshoot_access-denied.html) |
-| Thu | Review the username, host address and private key needed to connect to EC2 from Windows. | 3 Dec 2026 | 3 Dec 2026 | [Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-linux-inst-ssh.html) |
-| Fri | Diagnose the private key permission error during an SSH attempt from PowerShell. | 4 Dec 2026 | 4 Dec 2026 | [EC2](https://000004.awsfcaj.com/) |
-
-*Dates estimated from weekly notes (Mon, Tue, Wed, Thu).*
-
-*I began exploring OmniInbox around 5 December.*
+| Mon | - Review AWS Budgets<br> + Monthly cost budget<br> + Alert thresholds and notification recipients | 30 Nov 2026 | 30 Nov 2026 | [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) |
+| Tue | - Organise troubleshooting references<br> + Service troubleshooting guides<br> + AWS Support channels | 1 Dec 2026 | 1 Dec 2026 | [AWS Support](https://docs.aws.amazon.com/awssupport/latest/user/getting-started.html) |
+| Wed | - Review IAM permissions<br> + Actions and resources in a policy<br>- Review possible causes of an access denial | 2 Dec 2026 | 2 Dec 2026 | [IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/troubleshoot_access-denied.html) |
+| Thu | - Prepare to connect to EC2 from Windows<br> + Host address and username<br> + Private key file (.pem)<br> + SSH port in the security group | 3 Dec 2026 | 3 Dec 2026 | [Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-linux-inst-ssh.html) |
+| Fri | - Attempt to sign in to EC2 from PowerShell<br> + Permission denied (publickey) error<br> + Warning about other users having read access to the key<br>- Check permissions on the .pem file | 4 Dec 2026 | 4 Dec 2026 | [EC2](https://000004.awsfcaj.com/) |
 
 ### Week 10 Results
 

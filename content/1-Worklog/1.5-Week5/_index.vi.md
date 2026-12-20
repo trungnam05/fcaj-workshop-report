@@ -9,19 +9,17 @@ pre: " <b> 1.5. </b> "
 ### Mục tiêu tuần 5
 
 - Tìm hiểu cách phân phối nội dung tĩnh từ Amazon S3 qua CloudFront.
-- Phân biệt cách tổ chức dữ liệu trong DynamoDB với cách lưu dữ liệu tạm thời trong ElastiCache.
+- Tìm hiểu cách chọn khóa cho các truy vấn DynamoDB.
 
 ### Các công việc cần triển khai trong tuần này
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| Thứ | Công việc | Bắt đầu dự kiến | Hoàn thành dự kiến | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Phân tích luồng tải tệp từ trình duyệt qua CloudFront đến S3. | 26/10/2026 | 26/10/2026 | [CloudFront & S3](https://000094.awsfcaj.com/vi/) |
-| 3 | Tìm hiểu cách áp dụng quy tắc lọc yêu cầu web. | 27/10/2026 | 27/10/2026 | [AWS WAF](https://000026.awsfcaj.com/) |
-| 4 | Tìm hiểu cách kiểm soát quyền truy cập bucket và đối tượng. | 28/10/2026 | 28/10/2026 | [S3 Security](https://000069.awsfcaj.com/) |
-| 5 | Tìm hiểu bảng, khóa chính và chỉ mục phụ trong DynamoDB. | 29/10/2026 | 29/10/2026 | [DynamoDB](https://000060.awsfcaj.com/vi/) |
-| 6 | So sánh cách đọc dữ liệu từ bộ nhớ đệm và từ nguồn dữ liệu gốc. | 30/10/2026 | 30/10/2026 | [ElastiCache](https://000061.awsfcaj.com/vi/) |
-
-*Ngày học trong bảng là ước lượng theo tiến độ của tuần.*
+| 2 | - Tìm hiểu Amazon CloudFront<br> + Content Delivery Network (CDN)<br> + Distribution và Origin<br> + Cache Behavior<br> + Origin Access Control (OAC)<br>- Tìm hiểu cách kết hợp CloudFront với Amazon S3 | 26/10/2026 | 26/10/2026 | [CloudFront & S3](https://000094.awsfcaj.com/vi/) |
+| 3 | - Tìm hiểu AWS WAF<br> + Web ACL và Rule<br> + Điều kiện kiểm tra yêu cầu HTTP<br> + Hành động Allow, Block và Count | 27/10/2026 | 27/10/2026 | [AWS WAF](https://000026.awsfcaj.com/) |
+| 4 | - Tìm hiểu cách bảo vệ nội dung trên S3<br> + Block Public Access<br> + Bucket Policy<br>- Phân biệt truy cập trực tiếp S3 và truy cập qua CloudFront | 28/10/2026 | 28/10/2026 | [S3 Security](https://000069.awsfcaj.com/) |
+| 5 | - Tìm hiểu Amazon DynamoDB<br> + Table, Item và Attribute<br> + Partition Key và Sort Key | 29/10/2026 | 29/10/2026 | [DynamoDB](https://000060.awsfcaj.com/vi/) |
+| 6 | - Tìm hiểu cách truy vấn DynamoDB<br> + Truy xuất một item bằng khóa chính<br> + Truy vấn theo khóa khác qua Secondary Index | 30/10/2026 | 30/10/2026 | [DynamoDB](https://000060.awsfcaj.com/vi/) |
 
 ### Kết quả đạt được tuần 5
 
@@ -32,4 +30,3 @@ pre: " <b> 1.5. </b> "
 - Nắm được cách tổ chức và truy xuất dữ liệu trong **DynamoDB**.
   - Một bảng chứa các mục dữ liệu (item). Mỗi mục gồm các thuộc tính (attribute).
   - Khóa chính xác định duy nhất một mục. Chỉ mục phụ hỗ trợ truy vấn theo một khóa khác.
-- Xác định được trường hợp dùng **ElastiCache** để giảm số lần đọc lặp lại và lưu ý cập nhật bộ nhớ đệm khi dữ liệu gốc thay đổi.

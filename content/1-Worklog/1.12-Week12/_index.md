@@ -13,15 +13,13 @@ pre: " <b> 1.12. </b> "
 
 ### Weekly Tasks
 
-| Day | Task | Start date | Completion date | Reference |
+| Day | Task | Planned start | Planned finish | Reference |
 | --- | --- | --- | --- | --- |
-| Mon | Review the two failure tests in which the team tracked messages to the dead-letter queue (DLQ). | 14 Dec 2026 | 14 Dec 2026 | [Amazon SQS](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html) |
-| Tue | Identify the REST access log fields for checking status codes and response latency. | 15 Dec 2026 | 15 Dec 2026 | [API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-logging.html) |
-| Wed | Match routeKey, eventType and status in WebSocket access logs to the OmniInbox delivery flow. | 16 Dec 2026 | 16 Dec 2026 | [API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/websocket-api-logging.html) |
-| Thu | Check the alarm for messages in the DLQ and record its initial state. | 17 Dec 2026 | 17 Dec 2026 | [SQS & SNS](https://000077.awsfcaj.com/) |
-| Fri | Compile the OmniInbox message flow and latency test results. | 18 Dec 2026 | 18 Dec 2026 | [R1810](../../evidence/5-4-4-manual-2026-12-18-R1810-matched.csv) · [R1812](../../evidence/5-4-1-manual-2026-12-18-R1812-final.csv) |
-
-*Dates estimated from weekly notes (Tue, Wed).*
+| Mon | - Review the team’s two failure tests<br> + Processing attempts before the message reached the DLQ<br> + Normalizer alarm transition times<br>- Match CloudWatch history to both SNS emails | 14 Dec 2026 | 14 Dec 2026 | [Amazon SQS](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html) |
+| Tue | - Read REST API access logs<br> + Request method and resource path<br> + HTTP status code<br> + Response and integration latency | 15 Dec 2026 | 15 Dec 2026 | [API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-logging.html) |
+| Wed | - Read WebSocket API access logs<br> + Route key and event type<br> + Status code when posting to a connection<br>- Match the POST to @connections with its log entry | 16 Dec 2026 | 16 Dec 2026 | [API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/websocket-api-logging.html) |
+| Thu | - Configure an alarm for omni-inbound-dlq<br> + ApproximateNumberOfMessagesVisible metric<br> + Threshold of one or more visible messages in one minute<br>- Check the initial alarm state | 17 Dec 2026 | 17 Dec 2026 | [SQS & SNS](https://000077.awsfcaj.com/) |
+| Fri | - Compile OmniInbox test results<br> + R1812 passed all 17 Playwright tests<br> + R1810 delivered all 20 WebChat messages<br>- Compare REST and WebSocket latency for each message | 18 Dec 2026 | 18 Dec 2026 | [R1810](../../evidence/5-4-4-manual-2026-12-18-R1810-matched.csv) · [R1812](../../evidence/5-4-1-manual-2026-12-18-R1812-final.csv) |
 
 ### Week 12 Results
 

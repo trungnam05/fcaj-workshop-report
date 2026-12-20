@@ -9,19 +9,17 @@ pre: " <b> 1.6. </b> "
 ### Mục tiêu tuần 6
 
 - Phân biệt cách bảo vệ thông tin đăng nhập, quản lý khóa mã hóa và xác thực người dùng.
-- Tìm hiểu quy trình đóng gói và triển khai ứng dụng trên Amazon ECS.
+- Tìm hiểu cách Amazon Cognito xác thực người dùng ứng dụng web.
 
 ### Các công việc cần triển khai trong tuần này
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| Thứ | Công việc | Bắt đầu dự kiến | Hoàn thành dự kiến | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Đọc ví dụ quản lý thông tin đăng nhập RDS cho ứng dụng chạy trên Fargate. | 02/11/2026 | 02/11/2026 | [Secrets Manager](https://000096.awsfcaj.com/) |
-| 3 | Tìm hiểu cách sử dụng khóa KMS để mã hóa đối tượng S3. | 03/11/2026 | 03/11/2026 | [AWS KMS](https://000033.awsfcaj.com/vi/) |
-| 4 | Tìm hiểu cách ứng dụng xác thực người dùng với Cognito. | 04/11/2026 | 04/11/2026 | [Amazon Cognito](https://000141.awsfcaj.com/vi/) |
-| 5 | Xem quy trình đưa image lên ECR, khai báo tác vụ và tạo ECS service. | 05/11/2026 | 05/11/2026 | [Amazon ECS](https://000016.awsfcaj.com/) |
-| 6 | Xác định các bước trong quy trình cập nhật ứng dụng khi mã nguồn thay đổi. | 06/11/2026 | 06/11/2026 | [CI/CD for ECS](https://000017.awsfcaj.com/vi/) |
-
-*Ngày học trong bảng là ước lượng theo tiến độ của tuần.*
+| 2 | - Tìm hiểu AWS Secrets Manager<br> + Thông tin đăng nhập cơ sở dữ liệu<br> + Cách ứng dụng lấy thông tin kết nối RDS | 02/11/2026 | 02/11/2026 | [Secrets Manager](https://000096.awsfcaj.com/) |
+| 3 | - Tìm hiểu AWS Key Management Service (KMS)<br> + Khóa mã hóa và quyền sử dụng khóa<br>- Đọc ví dụ mã hóa đối tượng trên S3 | 03/11/2026 | 03/11/2026 | [AWS KMS](https://000033.awsfcaj.com/vi/) |
+| 4 | - Tìm hiểu Amazon Cognito<br> + User Pool<br> + App Client<br> + Thông tin đăng nhập của người dùng | 04/11/2026 | 04/11/2026 | [Amazon Cognito](https://000141.awsfcaj.com/vi/) |
+| 5 | - Tìm hiểu luồng đăng nhập của ứng dụng web<br> + Gửi thông tin đăng nhập đến Cognito<br> + Nhận token sau khi xác thực thành công | 05/11/2026 | 05/11/2026 | [Amazon Cognito](https://000141.awsfcaj.com/vi/) |
+| 6 | - Phân biệt các loại thông tin xác thực<br> + Token của người dùng sau khi đăng nhập<br> + Thông tin kết nối cơ sở dữ liệu của ứng dụng<br>- Đối chiếu với quyền truy cập AWS qua IAM Role | 06/11/2026 | 06/11/2026 | [Amazon Cognito](https://000141.awsfcaj.com/vi/)<br>[Secrets Manager](https://000096.awsfcaj.com/)<br>[IAM Role for EC2](https://000048.awsfcaj.com/vi/) |
 
 ### Kết quả đạt được tuần 6
 
@@ -29,7 +27,3 @@ pre: " <b> 1.6. </b> "
   - **Secrets Manager** lưu thông tin đăng nhập mà ứng dụng cần để kết nối với RDS.
   - **AWS KMS** quản lý khóa dùng để mã hóa dữ liệu, chẳng hạn tệp lưu trên S3.
   - **Amazon Cognito** xử lý việc đăng ký và đăng nhập của người dùng ứng dụng.
-- Mô tả được quy trình đưa một ứng dụng đóng gói bằng Docker lên **Amazon ECS**.
-  - Đẩy container image lên Amazon ECR và khai báo image trong task definition.
-  - ECS sử dụng task definition để chạy tác vụ. ECS service duy trì số tác vụ theo cấu hình.
-- Xác định được vị trí cần xem log khi quy trình CI/CD gặp lỗi ở bước đóng gói hoặc khi tác vụ mới khởi động trên ECS.

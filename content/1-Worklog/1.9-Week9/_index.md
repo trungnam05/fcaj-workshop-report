@@ -9,19 +9,17 @@ pre: " <b> 1.9. </b> "
 ### Week 9 Objectives
 
 - Study how AWS services store, query and visualise data.
-- Distinguish statistical reporting from machine learning classification.
+- Study how to count messages when an event is delivered more than once.
 
 ### Tasks for the Week
 
-| Day | Task | Start date | Completion date | Reference |
+| Day | Task | Planned start | Planned finish | Reference |
 | --- | --- | --- | --- | --- |
-| Mon | Review how S3 stores raw and processed data. | 23 Nov 2026 | 23 Nov 2026 | [Data Lake on AWS](https://000035.awsfcaj.com/) |
-| Tue | Review SQL queries over data stored in S3. | 24 Nov 2026 | 24 Nov 2026 | [Amazon Athena](https://000106.awsfcaj.com/) |
-| Wed | Study how a sample dataset becomes a chart and a dashboard. | 25 Nov 2026 | 25 Nov 2026 | [Amazon QuickSight](https://000073.awsfcaj.com/) |
-| Thu | Read the introduction to Amazon SageMaker in the machine learning track. | 26 Nov 2026 | 26 Nov 2026 | [AI/ML on AWS](https://cloudjourney.awsfcaj.com/7-aimlservice/) |
-| Fri | Review learning tracks related to application operations and testing. | 27 Nov 2026 | 27 Nov 2026 | [FCJ Workforce](https://cloudjourney.awsfcaj.com/8-fcjworkforce/) |
-
-*The daily dates are estimates based on the weekly study schedule.*
+| Mon | - Study data organisation on S3<br> + Raw and processed data<br> + Group data by query needs | 23 Nov 2026 | 23 Nov 2026 | [Data Lake on AWS](https://000035.awsfcaj.com/) |
+| Tue | - Explore Amazon Athena<br> + Source data in S3<br> + SQL filters and aggregations | 24 Nov 2026 | 24 Nov 2026 | [Amazon Athena](https://000106.awsfcaj.com/) |
+| Wed | - Review an AWS cost analysis example<br> + AWS Glue Data Catalog<br> + Query cost by service in Athena | 25 Nov 2026 | 25 Nov 2026 | [Glue & Athena](https://000040.awsfcaj.com/) |
+| Thu | - Explore Amazon QuickSight<br> + Datasets and charts<br> + Add charts to a dashboard | 26 Nov 2026 | 26 Nov 2026 | [Amazon QuickSight](https://000073.awsfcaj.com/) |
+| Fri | - Apply aggregation concepts to message data<br> + Group messages by receipt date<br> + Use message IDs to avoid double counting | 27 Nov 2026 | 27 Nov 2026 | [Amazon Athena](https://000106.awsfcaj.com/) |
 
 ### Week 9 Results
 
@@ -29,7 +27,4 @@ pre: " <b> 1.9. </b> "
   - **Amazon S3** holds raw and processed data in a data lake.
   - **Amazon Athena** runs SQL queries against data in S3.
   - **Amazon QuickSight** uses datasets to build charts and dashboards.
-- Distinguished two questions about message data.
-  - Counting daily messages requires receipt times and message identifiers to avoid duplicates.
-  - Supervised complaint classification requires labelled examples and data for evaluation.
-- **Team progress** – The team began defining the scope and architecture of **OmniInbox**, a shared inbox for multiple channels. My involvement began in [week 10](../1.10-week10/).
+- Counting distinct message IDs within a conversation prevents duplicate deliveries from inflating the message count.

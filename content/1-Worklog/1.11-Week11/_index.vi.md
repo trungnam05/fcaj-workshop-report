@@ -13,15 +13,13 @@ pre: " <b> 1.11. </b> "
 
 ### Các công việc cần triển khai trong tuần này
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| Thứ | Công việc | Bắt đầu dự kiến | Hoàn thành dự kiến | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Lần theo đường đi của tin nhắn từ webhook qua SQS đến Lambda để xác định nơi cần xem log khi xử lý thất bại. | 07/12/2026 | 07/12/2026 | [AWS Lambda](https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html) |
-| 3 | Thiết lập cảnh báo CloudWatch qua SNS cho lỗi chuẩn hóa tin nhắn của OmniInbox. | 08/12/2026 | 08/12/2026 | [CloudWatch](https://000008.awsfcaj.com/) |
-| 4 | Khắc phục lỗi kết nối để chạy ứng dụng Node.js trên EC2 với MySQL trên RDS. | 09/12/2026 | 09/12/2026 | [RDS](https://000005.awsfcaj.com/) |
-| 5 | Đối chiếu lỗi SSH do quyền đọc tệp khóa với lỗi kết nối do Security Group chỉ mở cổng MySQL. | 10/12/2026 | 10/12/2026 | [Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html) |
-| 6 | Tổng hợp các bước kiểm tra khi ứng dụng Node.js trên EC2 khởi động nhưng cần xác nhận kết nối MySQL. | 11/12/2026 | 11/12/2026 | [Amazon RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToInstance.html) |
-
-*Ngày bổ sung được ước lượng theo ghi chú trong tuần (thứ 2, thứ 5, thứ 6).*
+| 2 | - Phân tích luồng tin nhắn đến của OmniInbox<br> + Webhook và Lambda Ingest<br> + Hàng đợi SQS và Lambda Normalizer<br>- Xác định Log Group cần kiểm tra khi xử lý lỗi | 07/12/2026 | 07/12/2026 | [AWS Lambda](https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html) |
+| 3 | - Cấu hình CloudWatch Alarm cho Normalizer<br> + Metric Filter theo mẫu [NORMALIZER_FAILURE]<br> + Ngưỡng từ một lỗi trong 5 phút<br>- Chọn SNS Topic để nhận thông báo qua email | 08/12/2026 | 08/12/2026 | [CloudWatch](https://000008.awsfcaj.com/) |
+| 4 | - Thực hành kết nối ứng dụng Node.js với Amazon RDS<br> + Đăng nhập EC2 bằng MobaXterm<br> + Xử lý lỗi thiếu libatomic.so.1<br> + Kiểm tra kết nối MySQL | 09/12/2026 | 09/12/2026 | [RDS](https://000005.awsfcaj.com/) |
+| 5 | - Đối chiếu hai lỗi kết nối đến EC2<br> + Quyền đọc khóa riêng trên Windows<br> + Security Group chỉ mở cổng MySQL<br>- Phân biệt lỗi xác thực SSH và lỗi kết nối mạng | 10/12/2026 | 10/12/2026 | [Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html) |
+| 6 | - Tổng hợp các bước kiểm tra ứng dụng trên EC2<br> + Tiến trình Node.js lắng nghe trên cổng 5000<br> + Endpoint và tài khoản MySQL<br> + Thông báo kết nối RDS thành công | 11/12/2026 | 11/12/2026 | [Amazon RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToInstance.html) |
 
 ### Kết quả đạt được tuần 11
 

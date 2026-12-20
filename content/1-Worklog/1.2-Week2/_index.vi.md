@@ -13,15 +13,13 @@ pre: " <b> 1.2. </b> "
 
 ### Các công việc cần triển khai trong tuần này
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| Thứ | Công việc | Bắt đầu dự kiến | Hoàn thành dự kiến | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Tìm hiểu cách tổ chức IAM User theo IAM Group. | 05/10/2026 | 05/10/2026 | [AWS IAM](https://000002.awsfcaj.com/vi/) |
-| 3 | Phân tích quyền truy cập tài nguyên trong một IAM policy mẫu. | 06/10/2026 | 06/10/2026 | [AWS IAM](https://000002.awsfcaj.com/vi/) |
-| 4 | Tìm hiểu AMI, loại máy, key pair và Security Group. | 07/10/2026 | 07/10/2026 | [Amazon EC2](https://000004.awsfcaj.com/vi/) |
-| 5 | Tìm hiểu cách ứng dụng trên EC2 truy cập dịch vụ AWS thông qua IAM Role. | 08/10/2026 | 08/10/2026 | [IAM Role for EC2](https://000048.awsfcaj.com/vi/) |
-| 6 | So sánh cách lưu trữ website tĩnh trên S3 với cách chạy ứng dụng trên EC2. | 09/10/2026 | 09/10/2026 | [Amazon S3](https://000057.awsfcaj.com/vi/) |
-
-*Ngày học trong bảng là ước lượng theo tiến độ của tuần.*
+| 2 | - Tìm hiểu AWS Identity and Access Management (IAM)<br> + IAM User và User Group<br> + Quyền người dùng nhận từ nhóm | 05/10/2026 | 05/10/2026 | [AWS IAM](https://000002.awsfcaj.com/vi/) |
+| 3 | - Đọc một IAM Policy mẫu<br> + Effect, Action và Resource<br> + Phạm vi của Allow và Deny<br>- Xác định thao tác được phép trên từng tài nguyên | 06/10/2026 | 06/10/2026 | [AWS IAM](https://000002.awsfcaj.com/vi/) |
+| 4 | - Tìm hiểu Amazon EC2<br> + Amazon Machine Image (AMI)<br> + Instance Type<br> + Key Pair và Security Group | 07/10/2026 | 07/10/2026 | [Amazon EC2](https://000004.awsfcaj.com/vi/) |
+| 5 | - Tìm hiểu IAM Role cho EC2<br> + Quyền truy cập S3 của ứng dụng<br> + Thông tin xác thực tạm thời<br>- Lần theo cách ứng dụng đọc một tệp từ S3 | 08/10/2026 | 08/10/2026 | [IAM Role for EC2](https://000048.awsfcaj.com/vi/) |
+| 6 | - So sánh hai cách lưu trữ website<br> + Tệp HTML, CSS và JavaScript trên S3<br> + Ứng dụng có máy chủ xử lý yêu cầu trên EC2 | 09/10/2026 | 09/10/2026 | [Amazon S3](https://000057.awsfcaj.com/vi/) |
 
 ### Kết quả đạt được tuần 2
 

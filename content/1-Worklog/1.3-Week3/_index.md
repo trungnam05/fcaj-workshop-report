@@ -13,15 +13,13 @@ pre: " <b> 1.3. </b> "
 
 ### Tasks for the Week
 
-| Day | Task | Start date | Completion date | Reference |
+| Day | Task | Planned start | Planned finish | Reference |
 | --- | --- | --- | --- | --- |
-| Mon | Locate the subnets in the VPC diagram. | 12 Oct 2026 | 12 Oct 2026 | [Amazon VPC](https://000003.awsfcaj.com/) |
-| Tue | Trace the route from a public subnet to the internet gateway. | 13 Oct 2026 | 13 Oct 2026 | [Amazon VPC](https://000003.awsfcaj.com/) |
-| Wed | Review how to restrict the sources allowed to connect to EC2 over SSH. | 14 Oct 2026 | 14 Oct 2026 | [Amazon EC2](https://000004.awsfcaj.com/) |
-| Thu | Identify the DB subnet group, endpoint and security group used by RDS. | 15 Oct 2026 | 15 Oct 2026 | [Amazon RDS](https://000005.awsfcaj.com/) |
-| Fri | Review how to look up resource information from the command line. | 16 Oct 2026 | 16 Oct 2026 | [AWS CLI](https://000011.awsfcaj.com/) |
-
-*The daily dates are estimates based on the weekly study schedule.*
+| Mon | - Read an Amazon VPC diagram<br> + VPC and subnet CIDR blocks<br> + Public and private subnets | 12 Oct 2026 | 12 Oct 2026 | [Amazon VPC](https://000003.awsfcaj.com/) |
+| Tue | - Study VPC routing<br> + Route Table<br> + Internet Gateway<br>- Trace the route from a public subnet to the internet | 13 Oct 2026 | 13 Oct 2026 | [Amazon VPC](https://000003.awsfcaj.com/) |
+| Wed | - Review EC2 security groups<br> + Inbound and outbound rules<br> + Restrict SSH access on port 22 by source IP | 14 Oct 2026 | 14 Oct 2026 | [Amazon EC2](https://000004.awsfcaj.com/) |
+| Thu | - Study how EC2 connects to Amazon RDS<br> + DB Subnet Group<br> + MySQL endpoint and port 3306<br> + Allowed sources in the RDS security group | 15 Oct 2026 | 15 Oct 2026 | [Amazon RDS](https://000005.awsfcaj.com/) |
+| Fri | - Explore the AWS CLI<br> + Region and profile settings<br>- Read the results of an EC2 instance query | 16 Oct 2026 | 16 Oct 2026 | [AWS CLI](https://000011.awsfcaj.com/) |
 
 ### Week 3 Results
 

@@ -13,12 +13,10 @@ pre: " <b> 1.1. </b> "
 
 ### Các công việc cần triển khai trong tuần này
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| Thứ | Công việc | Bắt đầu dự kiến | Hoàn thành dự kiến | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 5 | Tạo tài khoản AWS và nhận 100 USD tín dụng ban đầu. | 01/10/2026 | 01/10/2026 | [AWS Free Tier](https://000001.awsfcaj.com/vi/) |
-| 6 | Hoàn thành 5 hoạt động trong Explore AWS để nhận thêm 100 USD. | 02/10/2026 | 02/10/2026 | [Explore AWS](https://000001.awsfcaj.com/vi/) |
-
-*Ngày học trong bảng là ước lượng theo tiến độ của tuần.*
+| 5 | - Đăng ký tài khoản AWS<br> + Kích hoạt tài khoản<br> + Kiểm tra 100 USD AWS Credits ban đầu<br>- Làm quen với AWS Management Console và chọn Region | 01/10/2026 | 01/10/2026 | [AWS Free Tier](https://000001.awsfcaj.com/vi/) |
+| 6 | - Thực hiện 5 hoạt động trong Explore AWS<br> + Tạo ngân sách với AWS Budgets<br> + Khởi chạy EC2 và tạo cơ sở dữ liệu RDS<br> + Thử AWS Lambda và Amazon Bedrock Playground<br>- Kiểm tra tổng số dư 200 USD AWS Credits | 02/10/2026 | 02/10/2026 | [Explore AWS](https://000001.awsfcaj.com/vi/) |
 
 ### Kết quả đạt được tuần 1
 

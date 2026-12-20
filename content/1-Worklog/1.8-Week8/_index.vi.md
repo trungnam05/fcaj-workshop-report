@@ -9,19 +9,17 @@ pre: " <b> 1.8. </b> "
 ### Mục tiêu tuần 8
 
 - Tìm hiểu kiến trúc của ứng dụng chat serverless trong First Cloud Journey.
-- Phân biệt công cụ giám sát ứng dụng, phân tích chi phí và di chuyển cơ sở dữ liệu.
+- Tìm hiểu cách kết hợp CloudWatch và X-Ray để xác định nguyên nhân một yêu cầu bị chậm.
 
 ### Các công việc cần triển khai trong tuần này
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| Thứ | Công việc | Bắt đầu dự kiến | Hoàn thành dự kiến | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Đọc sơ đồ từ lúc người dùng tải trang, đăng nhập đến khi truy cập hội thoại. | 16/11/2026 | 16/11/2026 | [Serverless chat](https://000117.awsfcaj.com/) |
-| 3 | Đối chiếu thông tin trong log, chỉ số theo thời gian và dấu vết của một yêu cầu. | 17/11/2026 | 17/11/2026 | [CloudWatch & X-Ray](https://000085.awsfcaj.com/) |
-| 4 | Tìm hiểu quy trình phân tích báo cáo chi phí và mức sử dụng tài nguyên. | 18/11/2026 | 18/11/2026 | [Glue & Athena](https://000040.awsfcaj.com/vi/) |
-| 5 | Tìm hiểu trường hợp di chuyển một máy ảo lên AWS. | 19/11/2026 | 19/11/2026 | [VM Import/Export](https://000014.awsfcaj.com/vi/) |
-| 6 | Phân biệt chuyển đổi lược đồ và di chuyển dữ liệu giữa hai hệ quản trị cơ sở dữ liệu. | 20/11/2026 | 20/11/2026 | [AWS SCT & DMS](https://000043.awsfcaj.com/vi/) |
-
-*Ngày học trong bảng là ước lượng theo tiến độ của tuần.*
+| 2 | - Tìm hiểu kiến trúc Serverless Chat<br> + Lưu giao diện trên Amazon S3<br> + Phân phối nội dung qua CloudFront | 16/11/2026 | 16/11/2026 | [Serverless chat](https://000117.awsfcaj.com/) |
+| 3 | - Tìm hiểu cách người dùng truy cập ứng dụng chat<br> + Đăng nhập bằng Cognito<br> + Gửi yêu cầu đến API Gateway | 17/11/2026 | 17/11/2026 | [Serverless chat](https://000117.awsfcaj.com/) |
+| 4 | - Lần theo cách tải lịch sử hội thoại<br> + Lambda nhận yêu cầu từ API Gateway<br> + Đọc dữ liệu hội thoại trong DynamoDB | 18/11/2026 | 18/11/2026 | [Serverless chat](https://000117.awsfcaj.com/) |
+| 5 | - Đối chiếu CloudWatch Metrics và Logs<br> + Khoanh vùng thời điểm chỉ số thay đổi<br> + Tìm log của yêu cầu trong cùng khoảng thời gian | 19/11/2026 | 19/11/2026 | [CloudWatch & X-Ray](https://000085.awsfcaj.com/) |
+| 6 | - Tìm hiểu cách đọc trace trên AWS X-Ray<br> + Thứ tự các dịch vụ xử lý yêu cầu<br> + Thời gian phản hồi của từng bước | 20/11/2026 | 20/11/2026 | [CloudWatch & X-Ray](https://000085.awsfcaj.com/) |
 
 ### Kết quả đạt được tuần 8
 
@@ -32,5 +30,3 @@ pre: " <b> 1.8. </b> "
   - **CloudWatch Metrics** cho biết thời điểm và mức độ biến động của chỉ số.
   - **CloudWatch Logs** lưu thông tin chi tiết của từng lần xử lý.
   - **AWS X-Ray** thể hiện các bước mà yêu cầu đã đi qua và thời gian của từng bước.
-- Nắm được cách sử dụng **AWS Glue** để mô tả dữ liệu báo cáo và **Amazon Athena** để truy vấn chi phí theo dịch vụ.
-- Phân biệt được việc chuyển máy ảo bằng VM Import/Export với chuyển cơ sở dữ liệu. Trong bài chuyển đổi cơ sở dữ liệu, SCT hỗ trợ chuyển lược đồ và DMS di chuyển bản ghi.

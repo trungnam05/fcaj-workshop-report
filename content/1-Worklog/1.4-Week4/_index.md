@@ -13,15 +13,13 @@ pre: " <b> 1.4. </b> "
 
 ### Tasks for the Week
 
-| Day | Task | Start date | Completion date | Reference |
+| Day | Task | Planned start | Planned finish | Reference |
 | --- | --- | --- | --- | --- |
-| Mon | Study how Elastic Load Balancing distributes requests to EC2 instances. | 19 Oct 2026 | 19 Oct 2026 | [EC2 Auto Scaling](https://000006.awsfcaj.com/) |
-| Tue | Review how an Auto Scaling group adjusts capacity to demand. | 20 Oct 2026 | 20 Oct 2026 | [EC2 Auto Scaling](https://000006.awsfcaj.com/) |
-| Wed | Read the CPUUtilization chart in CloudWatch. | 21 Oct 2026 | 21 Oct 2026 | [CloudWatch](https://000008.awsfcaj.com/) |
-| Thu | Compare CPU metrics with application logs over the same interval. | 22 Oct 2026 | 22 Oct 2026 | [CloudWatch](https://000008.awsfcaj.com/) |
-| Fri | Study scheduled start and stop operations for instances used during specific hours. | 23 Oct 2026 | 23 Oct 2026 | [AWS Lambda](https://000022.awsfcaj.com/) |
-
-*The daily dates are estimates based on the weekly study schedule.*
+| Mon | - Explore Elastic Load Balancing<br> + Listeners and target groups<br> + Health Check<br>- Trace how a request reaches an EC2 instance | 19 Oct 2026 | 19 Oct 2026 | [EC2 Auto Scaling](https://000006.awsfcaj.com/) |
+| Tue | - Study EC2 Auto Scaling<br> + Auto Scaling Group<br> + Minimum, desired and maximum capacity<br> + Scaling policies for changing demand | 20 Oct 2026 | 20 Oct 2026 | [EC2 Auto Scaling](https://000006.awsfcaj.com/) |
+| Wed | - Read an Amazon CloudWatch chart<br> + EC2 CPUUtilization metric<br> + Time range and metric period<br>- Locate a spike in CPU usage | 21 Oct 2026 | 21 Oct 2026 | [CloudWatch](https://000008.awsfcaj.com/) |
+| Thu | - Explore CloudWatch Logs<br> + Log groups, log streams and log events<br>- Match the CPU spike to application logs | 22 Oct 2026 | 22 Oct 2026 | [CloudWatch](https://000008.awsfcaj.com/) |
+| Fri | - Review scheduled EC2 operation<br> + Operating hours in the lab<br> + How Lambda starts and stops instances | 23 Oct 2026 | 23 Oct 2026 | [AWS Lambda](https://000022.awsfcaj.com/) |
 
 ### Week 4 Results
 

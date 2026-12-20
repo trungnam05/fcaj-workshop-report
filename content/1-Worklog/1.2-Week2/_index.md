@@ -13,15 +13,13 @@ pre: " <b> 1.2. </b> "
 
 ### Tasks for the Week
 
-| Day | Task | Start date | Completion date | Reference |
+| Day | Task | Planned start | Planned finish | Reference |
 | --- | --- | --- | --- | --- |
-| Mon | Review how IAM groups organise users. | 5 Oct 2026 | 5 Oct 2026 | [AWS IAM](https://000002.awsfcaj.com/) |
-| Tue | Analyse resource permissions in a sample IAM policy. | 6 Oct 2026 | 6 Oct 2026 | [AWS IAM](https://000002.awsfcaj.com/) |
-| Wed | Review AMIs, instance types, key pairs and security groups. | 7 Oct 2026 | 7 Oct 2026 | [Amazon EC2](https://000004.awsfcaj.com/) |
-| Thu | Study how applications on EC2 access AWS services through an IAM role. | 8 Oct 2026 | 8 Oct 2026 | [IAM Role for EC2](https://000048.awsfcaj.com/) |
-| Fri | Compare static website hosting on S3 with running an application on EC2. | 9 Oct 2026 | 9 Oct 2026 | [Amazon S3](https://000057.awsfcaj.com/) |
-
-*The daily dates are estimates based on the weekly study schedule.*
+| Mon | - Explore AWS Identity and Access Management (IAM)<br> + IAM users and user groups<br> + Permissions inherited from a group | 5 Oct 2026 | 5 Oct 2026 | [AWS IAM](https://000002.awsfcaj.com/) |
+| Tue | - Read a sample IAM policy<br> + Effect, Action and Resource<br> + Scope of Allow and Deny<br>- Identify permitted actions for each resource | 6 Oct 2026 | 6 Oct 2026 | [AWS IAM](https://000002.awsfcaj.com/) |
+| Wed | - Explore Amazon EC2<br> + Amazon Machine Image (AMI)<br> + Instance Type<br> + Key pairs and security groups | 7 Oct 2026 | 7 Oct 2026 | [Amazon EC2](https://000004.awsfcaj.com/) |
+| Thu | - Study IAM roles for EC2<br> + Application permissions for S3<br> + Temporary credentials<br>- Trace how an application reads an S3 object | 8 Oct 2026 | 8 Oct 2026 | [IAM Role for EC2](https://000048.awsfcaj.com/) |
+| Fri | - Compare two ways to host a website<br> + HTML, CSS and JavaScript files on S3<br> + Server-side request processing on EC2 | 9 Oct 2026 | 9 Oct 2026 | [Amazon S3](https://000057.awsfcaj.com/) |
 
 ### Week 2 Results
 

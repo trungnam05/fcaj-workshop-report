@@ -13,12 +13,10 @@ pre: " <b> 1.1. </b> "
 
 ### Tasks for the Week
 
-| Day | Task | Start date | Completion date | Reference |
+| Day | Task | Planned start | Planned finish | Reference |
 | --- | --- | --- | --- | --- |
-| Thu | Create an AWS account and receive the initial $100 in credits. | 1 Oct 2026 | 1 Oct 2026 | [AWS Free Tier](https://000001.awsfcaj.com/) |
-| Fri | Complete the five Explore AWS activities to earn another $100. | 2 Oct 2026 | 2 Oct 2026 | [Explore AWS](https://000001.awsfcaj.com/) |
-
-*The daily dates are estimates based on the weekly study schedule.*
+| Thu | - Create an AWS account<br> + Account activation<br> + Initial USD 100 credit balance<br>- Explore the AWS Management Console and select a Region | 1 Oct 2026 | 1 Oct 2026 | [AWS Free Tier](https://000001.awsfcaj.com/) |
+| Fri | - Complete five Explore AWS activities<br> + Set a budget in AWS Budgets<br> + Launch an EC2 instance and create an RDS database<br> + Try AWS Lambda and the Amazon Bedrock playground<br>- Verify the total credit balance of USD 200 | 2 Oct 2026 | 2 Oct 2026 | [Explore AWS](https://000001.awsfcaj.com/) |
 
 ### Week 1 Results
 

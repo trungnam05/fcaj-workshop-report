@@ -13,15 +13,13 @@ pre: " <b> 1.4. </b> "
 
 ### Các công việc cần triển khai trong tuần này
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| Thứ | Công việc | Bắt đầu dự kiến | Hoàn thành dự kiến | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Tìm hiểu cách Elastic Load Balancing phân phối yêu cầu đến EC2. | 19/10/2026 | 19/10/2026 | [EC2 Auto Scaling](https://000006.awsfcaj.com/) |
-| 3 | Phân tích cách Auto Scaling Group điều chỉnh số máy theo tải. | 20/10/2026 | 20/10/2026 | [EC2 Auto Scaling](https://000006.awsfcaj.com/) |
-| 4 | Đọc biểu đồ CPUUtilization trên CloudWatch. | 21/10/2026 | 21/10/2026 | [CloudWatch](https://000008.awsfcaj.com/vi/) |
-| 5 | Đối chiếu biểu đồ CPU với log ứng dụng trong cùng khoảng thời gian. | 22/10/2026 | 22/10/2026 | [CloudWatch](https://000008.awsfcaj.com/vi/) |
-| 6 | Tìm hiểu cách tự động bật và tắt các máy chỉ dùng trong một số khung giờ. | 23/10/2026 | 23/10/2026 | [AWS Lambda](https://000022.awsfcaj.com/vi/) |
-
-*Ngày học trong bảng là ước lượng theo tiến độ của tuần.*
+| 2 | - Tìm hiểu Elastic Load Balancing<br> + Listener và Target Group<br> + Health Check<br>- Theo dõi cách yêu cầu được chuyển đến máy EC2 | 19/10/2026 | 19/10/2026 | [EC2 Auto Scaling](https://000006.awsfcaj.com/) |
+| 3 | - Tìm hiểu EC2 Auto Scaling<br> + Auto Scaling Group<br> + Số máy tối thiểu, mong muốn và tối đa<br> + Chính sách tăng và giảm số máy theo tải | 20/10/2026 | 20/10/2026 | [EC2 Auto Scaling](https://000006.awsfcaj.com/) |
+| 4 | - Đọc biểu đồ Amazon CloudWatch<br> + Chỉ số CPUUtilization của EC2<br> + Khoảng thời gian và chu kỳ lấy mẫu<br>- Xác định thời điểm CPU tăng cao | 21/10/2026 | 21/10/2026 | [CloudWatch](https://000008.awsfcaj.com/vi/) |
+| 5 | - Tìm hiểu CloudWatch Logs<br> + Log Group, Log Stream và Log Event<br>- Đối chiếu thời điểm CPU tăng với log ứng dụng | 22/10/2026 | 22/10/2026 | [CloudWatch](https://000008.awsfcaj.com/vi/) |
+| 6 | - Tìm hiểu cách hẹn giờ chạy EC2<br> + Khung giờ sử dụng máy trong bài lab<br> + Vai trò của Lambda khi bật và dừng máy | 23/10/2026 | 23/10/2026 | [AWS Lambda](https://000022.awsfcaj.com/vi/) |
 
 ### Kết quả đạt được tuần 4
 

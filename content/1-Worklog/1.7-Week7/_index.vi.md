@@ -13,15 +13,13 @@ pre: " <b> 1.7. </b> "
 
 ### Các công việc cần triển khai trong tuần này
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| Thứ | Công việc | Bắt đầu dự kiến | Hoàn thành dự kiến | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Đọc ví dụ Lambda nhận sự kiện từ S3 và ghi dữ liệu vào DynamoDB. | 09/11/2026 | 09/11/2026 | [Lambda & DynamoDB](https://000078.awsfcaj.com/vi/) |
-| 3 | Tìm hiểu cách giao diện gọi API để truy cập dữ liệu thông qua Lambda. | 10/11/2026 | 10/11/2026 | [API Gateway](https://000079.awsfcaj.com/vi/) |
-| 4 | Xem cách mô tả tài nguyên serverless trong mẫu triển khai. | 11/11/2026 | 11/11/2026 | [AWS SAM](https://000080.awsfcaj.com/vi/) |
-| 5 | Phân tích các bước đặt hàng và xử lý đơn hàng trong Book Store. | 12/11/2026 | 12/11/2026 | [SQS & SNS](https://000083.awsfcaj.com/vi/) |
-| 6 | Tìm hiểu cách kiểm tra log Lambda và truy vết yêu cầu. | 13/11/2026 | 13/11/2026 | [CloudWatch & X-Ray](https://000085.awsfcaj.com/) |
-
-*Ngày học trong bảng là ước lượng theo tiến độ của tuần.*
+| 2 | - Tìm hiểu AWS Lambda qua ví dụ xử lý tệp<br> + Sự kiện tạo đối tượng trên S3<br> + Dữ liệu đầu vào của Lambda<br> + Ghi kết quả vào DynamoDB | 09/11/2026 | 09/11/2026 | [Lambda & DynamoDB](https://000078.awsfcaj.com/vi/) |
+| 3 | - Tìm hiểu Amazon API Gateway<br> + Resource và HTTP Method<br> + Tích hợp với Lambda<br>- Lần theo yêu cầu từ giao diện đến DynamoDB | 10/11/2026 | 10/11/2026 | [API Gateway](https://000079.awsfcaj.com/vi/) |
+| 4 | - Tìm hiểu cách Book Store tiếp nhận đơn hàng<br> + Yêu cầu POST /books/order<br> + Đưa đơn vào hàng đợi SQS<br> + Gửi thông báo đơn mới qua SNS | 11/11/2026 | 11/11/2026 | [SQS & SNS](https://000083.awsfcaj.com/vi/) |
+| 5 | - Phân tích cách xử lý đơn đang chờ<br> + Đọc đơn qua GET /books/order<br> + Lưu đơn đã xử lý vào DynamoDB<br> + Xóa tin tương ứng khỏi SQS | 12/11/2026 | 12/11/2026 | [SQS & SNS](https://000083.awsfcaj.com/vi/) |
+| 6 | - Tìm hiểu cách theo dõi yêu cầu serverless<br> + Log của từng lần gọi Lambda<br> + Thời gian xử lý từng bước trên AWS X-Ray | 13/11/2026 | 13/11/2026 | [CloudWatch & X-Ray](https://000085.awsfcaj.com/) |
 
 ### Kết quả đạt được tuần 7
 

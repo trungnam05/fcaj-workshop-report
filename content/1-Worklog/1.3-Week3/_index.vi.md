@@ -13,15 +13,13 @@ pre: " <b> 1.3. </b> "
 
 ### Các công việc cần triển khai trong tuần này
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| Thứ | Công việc | Bắt đầu dự kiến | Hoàn thành dự kiến | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Xác định vị trí các subnet trong sơ đồ VPC. | 12/10/2026 | 12/10/2026 | [Amazon VPC](https://000003.awsfcaj.com/) |
-| 3 | Lần theo tuyến từ public subnet đến Internet Gateway. | 13/10/2026 | 13/10/2026 | [Amazon VPC](https://000003.awsfcaj.com/) |
-| 4 | Xem cách giới hạn nguồn được phép kết nối SSH vào EC2. | 14/10/2026 | 14/10/2026 | [Amazon EC2](https://000004.awsfcaj.com/vi/) |
-| 5 | Tìm hiểu DB subnet group, endpoint và Security Group của RDS. | 15/10/2026 | 15/10/2026 | [Amazon RDS](https://000005.awsfcaj.com/vi/) |
-| 6 | Tìm hiểu cách tra cứu thông tin tài nguyên bằng dòng lệnh. | 16/10/2026 | 16/10/2026 | [AWS CLI](https://000011.awsfcaj.com/) |
-
-*Ngày học trong bảng là ước lượng theo tiến độ của tuần.*
+| 2 | - Đọc sơ đồ Amazon VPC<br> + CIDR của VPC và từng subnet<br> + Public Subnet và Private Subnet | 12/10/2026 | 12/10/2026 | [Amazon VPC](https://000003.awsfcaj.com/) |
+| 3 | - Tìm hiểu cách định tuyến trong VPC<br> + Route Table<br> + Internet Gateway<br>- Lần theo đường đi từ public subnet ra Internet | 13/10/2026 | 13/10/2026 | [Amazon VPC](https://000003.awsfcaj.com/) |
+| 4 | - Tìm hiểu Security Group của EC2<br> + Inbound Rule và Outbound Rule<br> + Giới hạn địa chỉ IP được kết nối SSH qua cổng 22 | 14/10/2026 | 14/10/2026 | [Amazon EC2](https://000004.awsfcaj.com/vi/) |
+| 5 | - Tìm hiểu kết nối từ EC2 đến Amazon RDS<br> + DB Subnet Group<br> + MySQL endpoint và cổng 3306<br> + Nguồn truy cập trong Security Group của RDS | 15/10/2026 | 15/10/2026 | [Amazon RDS](https://000005.awsfcaj.com/vi/) |
+| 6 | - Tìm hiểu AWS CLI<br> + Cấu hình Region và profile<br>- Đọc kết quả truy vấn thông tin máy EC2 | 16/10/2026 | 16/10/2026 | [AWS CLI](https://000011.awsfcaj.com/) |
 
 ### Kết quả đạt được tuần 3
 
