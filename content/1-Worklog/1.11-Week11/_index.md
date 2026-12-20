@@ -15,8 +15,13 @@ pre: " <b> 1.11. </b> "
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
+| Mon | Trace an inbound message from the webhook through SQS to Lambda and identify where to look for failures. | 7 Dec 2026 | 7 Dec 2026 | [AWS Lambda](https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html) |
 | Tue | Configure a CloudWatch alarm with SNS notifications for OmniInbox message normalization failures. | 8 Dec 2026 | 8 Dec 2026 | [CloudWatch](https://000008.awsfcaj.com/) |
 | Wed | Resolve connectivity issues to run the Node.js application on EC2 with MySQL on RDS. | 9 Dec 2026 | 9 Dec 2026 | [RDS](https://000005.awsfcaj.com/) |
+| Thu | Contrast the private key permission error with the connectivity issue caused by a security group allowing only MySQL. | 10 Dec 2026 | 10 Dec 2026 | [Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html) |
+| Fri | Document how to verify the MySQL connection separately from Node.js startup on EC2. | 11 Dec 2026 | 11 Dec 2026 | [Amazon RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToInstance.html) |
+
+*Dates estimated from weekly notes (Mon, Thu, Fri).*
 
 ### Week 11 Results
 

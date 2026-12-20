@@ -16,3 +16,7 @@ chapter: false
 ### [Nhật ký công việc](1-worklog/)
 
 [12 tuần thực tập](1-worklog/) · [Giám sát OmniInbox](1-worklog/1.11-week11/) · [Kết quả kiểm thử](1-worklog/1.12-week12/)
+
+### [Bản đề xuất OmniInbox](2-proposal/)
+
+Giải pháp quản lý hội thoại đa kênh, kiến trúc AWS và chi phí dự kiến của nhóm.

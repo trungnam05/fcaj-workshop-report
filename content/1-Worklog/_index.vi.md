@@ -6,7 +6,9 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Nhật ký gồm **12 tuần** học theo [First Cloud Journey](https://cloudjourney.awsfcaj.com/vi/) và thực hiện dự án nhóm **OmniInbox**, từ **01/10/2026 đến 19/12/2026**. Thời gian thực tập tại AWS Việt Nam kéo dài đến 01/01/2027.
+Nhật ký gồm **12 tuần** học theo [First Cloud Journey](https://cloudjourney.awsfcaj.com/vi/) và thực hiện dự án nhóm **OmniInbox**, từ **01/10/2026 đến 18/12/2026**. Thời gian thực tập tại AWS Việt Nam kéo dài đến 01/01/2027.
+
+Bảng công việc ghi từ thứ Hai đến thứ Sáu. Tuần đầu bắt đầu vào thứ Năm, ngày 01/10. Phần kết quả tuần 12 có thêm lần kiểm tra cảnh báo ngày 19/12.
 
 [**Tuần 1** · Tạo tài khoản AWS và nhận 200 USD AWS Credits](1.1-week1/)
 

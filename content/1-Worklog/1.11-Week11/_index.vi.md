@@ -15,8 +15,13 @@ pre: " <b> 1.11. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
+| 2 | Lần theo đường đi của tin nhắn từ webhook qua SQS đến Lambda để xác định nơi cần xem log khi xử lý thất bại. | 07/12/2026 | 07/12/2026 | [AWS Lambda](https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html) |
 | 3 | Thiết lập cảnh báo CloudWatch qua SNS cho lỗi chuẩn hóa tin nhắn của OmniInbox. | 08/12/2026 | 08/12/2026 | [CloudWatch](https://000008.awsfcaj.com/) |
 | 4 | Khắc phục lỗi kết nối để chạy ứng dụng Node.js trên EC2 với MySQL trên RDS. | 09/12/2026 | 09/12/2026 | [RDS](https://000005.awsfcaj.com/) |
+| 5 | Đối chiếu lỗi SSH do quyền đọc tệp khóa với lỗi kết nối do Security Group chỉ mở cổng MySQL. | 10/12/2026 | 10/12/2026 | [Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html) |
+| 6 | Tổng hợp các bước kiểm tra khi ứng dụng Node.js trên EC2 khởi động nhưng cần xác nhận kết nối MySQL. | 11/12/2026 | 11/12/2026 | [Amazon RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToInstance.html) |
+
+*Ngày bổ sung được ước lượng theo ghi chú trong tuần (thứ 2, thứ 5, thứ 6).*
 
 ### Kết quả đạt được tuần 11
 

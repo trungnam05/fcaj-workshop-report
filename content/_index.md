@@ -16,3 +16,7 @@ chapter: false
 ### [Worklog](1-worklog/)
 
 [12 weeks of work](1-worklog/) · [OmniInbox monitoring](1-worklog/1.11-week11/) · [Test results](1-worklog/1.12-week12/)
+
+### [OmniInbox proposal](2-proposal/)
+
+Our team’s approach to multichannel messaging, AWS architecture and estimated costs.

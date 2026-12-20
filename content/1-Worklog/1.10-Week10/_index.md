@@ -15,8 +15,13 @@ pre: " <b> 1.10. </b> "
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
+| Mon | Summarise how to track account spending during lab work. | 30 Nov 2026 | 30 Nov 2026 | [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) |
+| Tue | Organise notes on AWS support channels for troubleshooting labs. | 1 Dec 2026 | 1 Dec 2026 | [AWS Support](https://docs.aws.amazon.com/awssupport/latest/user/getting-started.html) |
+| Wed | Review how to read IAM permissions when a resource operation is denied. | 2 Dec 2026 | 2 Dec 2026 | [IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/troubleshoot_access-denied.html) |
+| Thu | Review the username, host address and private key needed to connect to EC2 from Windows. | 3 Dec 2026 | 3 Dec 2026 | [Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-linux-inst-ssh.html) |
 | Fri | Diagnose the private key permission error during an SSH attempt from PowerShell. | 4 Dec 2026 | 4 Dec 2026 | [EC2](https://000004.awsfcaj.com/) |
-| Sat | Consider how two agents looking at the same conversation can tell who is responsible for replying. | 5 Dec 2026 | 5 Dec 2026 | OmniInbox |
+
+*Dates estimated from weekly notes (Mon, Tue, Wed, Thu).*
 
 *I began exploring OmniInbox around 5 December.*
 

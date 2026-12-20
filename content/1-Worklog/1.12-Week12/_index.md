@@ -15,10 +15,13 @@ pre: " <b> 1.12. </b> "
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Mon | The team tests two message failures and records delivery to the dead-letter queue (DLQ). | 14 Dec 2026 | 14 Dec 2026 | OmniInbox · 5.4.3 |
+| Mon | Review the two failure tests in which the team tracked messages to the dead-letter queue (DLQ). | 14 Dec 2026 | 14 Dec 2026 | [Amazon SQS](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html) |
+| Tue | Identify the REST access log fields for checking status codes and response latency. | 15 Dec 2026 | 15 Dec 2026 | [API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-logging.html) |
+| Wed | Match routeKey, eventType and status in WebSocket access logs to the OmniInbox delivery flow. | 16 Dec 2026 | 16 Dec 2026 | [API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/websocket-api-logging.html) |
 | Thu | Check the alarm for messages in the DLQ and record its initial state. | 17 Dec 2026 | 17 Dec 2026 | [SQS & SNS](https://000077.awsfcaj.com/) |
-| Fri | Compile the OmniInbox message flow and latency test results. | 18 Dec 2026 | 18 Dec 2026 | R1810 · R1812 |
-| Sat | Match CloudWatch alarm history to email notifications received through SNS. | 19 Dec 2026 | 19 Dec 2026 | OmniInbox · 5.4, 5.6 |
+| Fri | Compile the OmniInbox message flow and latency test results. | 18 Dec 2026 | 18 Dec 2026 | [R1810](../../evidence/5-4-4-manual-2026-12-18-R1810-matched.csv) · [R1812](../../evidence/5-4-1-manual-2026-12-18-R1812-final.csv) |
+
+*Dates estimated from weekly notes (Tue, Wed).*
 
 ### Week 12 Results
 
@@ -26,7 +29,7 @@ pre: " <b> 1.12. </b> "
 - Matched **two failure tests on 14 December** with CloudWatch history and email notifications.
   - Each message went through five failed processing attempts before reaching the dead-letter queue (DLQ).
   - Both emails, at **21:21 and 22:29** Vietnam time, matched the message normalizer alarm.
-  - The separate DLQ alarm was created on 17 December. By 19 December, its history showed only a transition from `INSUFFICIENT_DATA` to `OK`. Email delivery for this alarm remains unverified.
+  - On 19 December, I sent one synthetic WebChat message directly to the DLQ. The alarm entered `ALARM` at 19:41:06 and I received the SNS email. After redriving the message to the inbound queue, I verified that DynamoDB held exactly one message. The alarm returned to `OK` at 19:47:06 (UTC+7). [DLQ · UTC](../../evidence/5-4-3-dlq-20261219.csv)
 - Compiled the team’s 18 December message flow results. **All 17 Playwright tests passed in R1812**, covering 11 scenarios.
   - The team tested live Telegram and three simulated channels, WebChat, Shopee and Zalo.
   - In the WebChat retry case, the API response, WebSocket event and conversation history shared the same message ID. The status changed from `FAILED` to `SENT` and the interface showed one message.

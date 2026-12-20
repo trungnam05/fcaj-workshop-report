@@ -6,7 +6,9 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-This worklog covers **12 weeks** of study with [First Cloud Journey](https://cloudjourney.awsfcaj.com/) and work on the **OmniInbox** team project, from **1 October to 19 December 2026**. The internship at AWS Vietnam continues until 1 January 2027.
+This worklog covers **12 weeks** of study with [First Cloud Journey](https://cloudjourney.awsfcaj.com/) and work on the **OmniInbox** team project, from **1 October to 18 December 2026**. The internship at AWS Vietnam continues until 1 January 2027.
+
+The tables cover Monday to Friday, starting on Thursday, 1 October. The Week 12 results also include the alarm check on 19 December.
 
 [**Week 1** · Creating an AWS account and earning $200 in AWS credits](1.1-week1/)
 
