@@ -6,26 +6,29 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-### Week 1 Objectives
+### Week 1 objectives
 
-- Learn how to create an AWS account and earn **$200 in AWS credits** through AWS Free Tier.
-- Get familiar with the AWS Management Console and learn how to track costs with AWS Budgets.
+- Understand the program and how to document my internship.
+- Explore the AWS Management Console and learn how to check lab costs.
 
-### Tasks for the Week
+### Tasks for the week
 
-| Day | Task | Planned start | Planned finish | Reference |
+| Day | Task | Start date | Completion date | References |
 | --- | --- | --- | --- | --- |
-| Thu | - Create an AWS account<br> + Account activation<br> + Initial USD 100 credit balance<br>- Explore the AWS Management Console and select a Region | 1 Oct 2026 | 1 Oct 2026 | [AWS Free Tier](https://000001.awsfcaj.com/) |
-| Fri | - Complete five Explore AWS activities<br> + Set a budget in AWS Budgets<br> + Launch an EC2 instance and create an RDS database<br> + Try AWS Lambda and the Amazon Bedrock playground<br>- Verify the total credit balance of USD 200 | 2 Oct 2026 | 2 Oct 2026 | [Explore AWS](https://000001.awsfcaj.com/) |
+| Thu | - Review the First Cloud AI Journey program<br>&emsp;+ Internship guidelines and requirements<br>&emsp;+ Using First Cloud Journey to plan my studies<br>- Review the AWS account registration steps | 01/10/2026 | 01/10/2026 | [First Cloud Journey](https://cloudjourney.awsfcaj.com/)<br>[AWS Free Tier](https://000001.awsfcaj.com/) |
+| Fri | - Explore the AWS Management Console<br>&emsp;+ Find services and select a Region<br>&emsp;+ Review activities in Explore AWS<br>&emsp;+ Check the AWS credit balance and charges | 02/10/2026 | 02/10/2026 | [AWS Free Tier](https://000001.awsfcaj.com/)<br>[AWS Budgets](https://000007.awsfcaj.com/) |
 
-### Week 1 Results
+### Week 1 outcomes
 
-- Created and activated an AWS account and received **$100 in initial credits**.
-- Completed **all five Explore AWS activities** and earned **$100 more**, at $20 per activity.
-  - **AWS Budgets** – Created a budget and configured a cost alert.
-  - **Amazon EC2** – Launched a virtual machine.
-  - **Amazon RDS** – Created a relational database.
-  - **AWS Lambda** – Created and tested a Lambda function.
-  - **Amazon Bedrock** – Submitted a prompt in the playground and reviewed the model’s response.
-- Received **$200 in AWS credits** in total during the first week.
-- Learned to find services, select a Region in the console and locate credits in **Billing and Cost Management**.
+- Identified the main **internship requirements**
+  - Keep weekly notes on the topics covered and what I learned.
+  - Record lab steps for the final report.
+- Learned to navigate **First Cloud Journey**
+  - Find workshops by AWS service.
+  - Check the prerequisites before starting and review the cleanup instructions at the end.
+- Explored the **AWS Management Console**
+  - Use the search bar to open a service.
+  - Check the selected **Region** when looking for an existing resource.
+- Learned how to track **AWS credits** and lab costs
+  - **Explore AWS** lists activities that can earn additional credits.
+  - In **Billing and Cost Management**, I can check the balance, expiration dates and charges by service.

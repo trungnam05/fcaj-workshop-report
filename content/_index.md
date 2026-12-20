@@ -7,16 +7,33 @@ chapter: false
 
 # Internship Report
 
-**Full name** &emsp; Duong Trung Nam
+### Student Information:
+&emsp; **Full Name:** Duong Trung Nam
 
-**University** &emsp; Ho Chi Minh City University of Technology and Education
+&emsp; **Phone Number:** 0899337791
 
-**Internship period** &emsp; 1 October 2026 – 1 January 2027
+&emsp; **Email:** vn.namdt@gmail.com
 
-### [Worklog](1-worklog/)
+&emsp; **University:** Ho Chi Minh City University of Technology and Engineering
 
-[12 weeks of work](1-worklog/) · [OmniInbox monitoring](1-worklog/1.11-week11/) · [Test results](1-worklog/1.12-week12/)
+&emsp; **Major:** Information Technology
 
-### [OmniInbox proposal](2-proposal/)
+&emsp; **Class:** UTE-SS4
 
-Our team’s approach to multichannel messaging, AWS architecture and estimated costs.
+&emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
+
+&emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
+
+&emsp; **Internship Duration:** From 01/10/2026 to 01/01/2027
+
+<img src="/images/duong-trung-nam.jpg" alt="Duong Trung Nam" width="500" style="max-width: 100%; height: auto;">
+
+### Report Content
+
+1.  [Worklog](1-Worklog/)
+2.  [Proposal](2-Proposal/)
+3.  [Published blog posts](3-BlogsPosted/)
+4.  [Events Attended](4-EventParticipated/)
+5.  [Workshop](5-Workshop/)
+6.  [Self-evaluation](6-Self-evaluation/)
+7.  [Sharing and Feedback](7-Feedback/)

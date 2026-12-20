@@ -1,0 +1,9 @@
+{{- $path := printf "images/4-EventParticipated/%s" (.Get "src") -}}
+{{- if or (not (.Get "optional")) (fileExists (printf "static/%s" $path)) -}}
+  {{- $caption := .Get "caption" -}}
+  <figure style="max-width: {{ .Get "width" }}px; margin: 1.4rem auto; text-align: center;">
+    <a href="{{ $path | relURL }}" rel="lightbox" title="{{ $caption }}">
+      <img src="{{ $path | relURL }}" alt="{{ $caption }}" loading="lazy" style="display: block; width: 100%; height: auto; margin: 0 auto;">
+    </a>
+  </figure>
+{{- end -}}

@@ -8,25 +8,35 @@ pre: " <b> 1.10. </b> "
 
 ### Mục tiêu tuần 10
 
-- Tìm hiểu cách kết nối SSH đến Amazon EC2 từ PowerShell và xử lý lỗi khi SSH từ chối khóa.
-- Làm quen với quy trình tiếp nhận và xử lý hội thoại trên OmniInbox.
+- Theo dõi phần xác thực và phân quyền mà nhóm triển khai cho OmniInbox.
+- Chuẩn bị các tình huống kiểm tra và xác định thông tin cần ghi nhận khi có lỗi.
 
 ### Các công việc cần triển khai trong tuần này
 
-| Thứ | Công việc | Bắt đầu dự kiến | Hoàn thành dự kiến | Nguồn tài liệu |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | - Tìm hiểu AWS Budgets<br> + Ngân sách chi phí theo tháng<br> + Ngưỡng cảnh báo và địa chỉ nhận thông báo | 30/11/2026 | 30/11/2026 | [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) |
-| 3 | - Tổng hợp tài liệu hỗ trợ khi làm lab<br> + Hướng dẫn xử lý lỗi của từng dịch vụ<br> + Các kênh liên hệ AWS Support | 01/12/2026 | 01/12/2026 | [AWS Support](https://docs.aws.amazon.com/awssupport/latest/user/getting-started.html) |
-| 4 | - Ôn lại cách đọc quyền IAM<br> + Thao tác và tài nguyên trong policy<br>- Tìm nguyên nhân một yêu cầu bị từ chối quyền | 02/12/2026 | 02/12/2026 | [IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/troubleshoot_access-denied.html) |
-| 5 | - Chuẩn bị kết nối SSH từ Windows đến EC2<br> + Địa chỉ máy và tên đăng nhập<br> + Tệp khóa riêng .pem<br> + Cổng SSH trong Security Group | 03/12/2026 | 03/12/2026 | [Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-linux-inst-ssh.html) |
-| 6 | - Thử đăng nhập EC2 bằng PowerShell<br> + Lỗi Permission denied (publickey)<br> + Cảnh báo quyền đọc tệp khóa của người dùng khác<br>- Kiểm tra quyền trên tệp .pem | 04/12/2026 | 04/12/2026 | [EC2](https://000004.awsfcaj.com/) |
+| 2 | - Tìm hiểu luồng đăng nhập của nhân viên trên Portal<br>&emsp;+ Amazon Cognito User Pool<br>&emsp;+ App Client<br>&emsp;+ Thông tin phiên đăng nhập | 30/11/2026 | 30/11/2026 | [Amazon Cognito](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools.html) |
+| 3 | - Chuẩn bị tình huống kiểm tra đăng nhập<br>&emsp;+ Tài khoản hợp lệ<br>&emsp;+ Sai thông tin đăng nhập<br>&emsp;+ Phiên đăng nhập hết hạn | 01/12/2026 | 01/12/2026 | [Đăng nhập với Cognito](https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-authentication-flow-methods.html) |
+| 4 | - Tìm hiểu cách nhóm quản lý cấu hình ứng dụng<br>&emsp;+ Các tham số mà Lambda cần đọc<br>&emsp;+ Quyền truy cập Parameter Store<br>- Xác định thông tin cần che khi chụp màn hình | 02/12/2026 | 02/12/2026 | [SSM Parameter Store](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html) |
+| 5 | - Đối chiếu chức năng của Lambda với quyền truy cập<br>&emsp;+ Ghi nhật ký vào CloudWatch<br>&emsp;+ Đọc tin từ SQS<br>&emsp;+ Lưu dữ liệu vào DynamoDB | 03/12/2026 | 03/12/2026 | [IAM Role cho Lambda](https://docs.aws.amazon.com/lambda/latest/dg/lambda-intro-execution-role.html) |
+| 6 | - Chuẩn bị cách ghi nhận kết quả kiểm thử<br>&emsp;+ Dữ liệu đầu vào và thao tác thực hiện<br>&emsp;+ Kết quả mong đợi<br>&emsp;+ Phản hồi của hệ thống và ảnh minh chứng | 04/12/2026 | 04/12/2026 | [Kiểm thử ứng dụng serverless](https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html) |
 
 ### Kết quả đạt được tuần 10
 
-- Tổng hợp ghi chú về **AWS Budgets, AWS Support và IAM** để tra cứu trong quá trình thực hành.
-- Xác định được nguyên nhân OpenSSH bỏ qua tệp khóa `.pem` trên Windows.
-  - PowerShell trả về `Permission denied (publickey)`. Cảnh báo phía trên cho biết một nhóm người dùng khác vẫn có quyền đọc khóa riêng.
-  - Sau lần chỉnh quyền đầu tiên, OpenSSH vẫn từ chối khóa. Phiên SSH thành công được ghi lại ở [tuần 11](../1.11-week11/).
-- Bắt đầu tìm hiểu **OmniInbox** vào khoảng ngày 05/12. Xác định hai tình huống cần kiểm tra trên giao diện nhân viên.
-  - Hai nhân viên cùng mở một hội thoại cần biết ai đang phụ trách trả lời.
-  - Khi khách gửi tin mới, cần kiểm tra cả thời điểm tin xuất hiện trên giao diện và nội dung lưu trong lịch sử.
+- Hiểu quy trình **xác thực nhân viên** trong OmniInbox
+  - Nhân viên đăng nhập trên Portal bằng tài khoản do nhóm quản lý trong **Amazon Cognito**.
+  - Sau khi đăng nhập, ứng dụng sử dụng token để truy cập các API yêu cầu xác thực.
+- Phân biệt được kết quả mong đợi của các **tình huống đăng nhập**
+  - Với thông tin hợp lệ, nhân viên có thể mở hộp thư và xem danh sách hội thoại.
+  - Với mật khẩu sai, ứng dụng cần báo lỗi và giữ người dùng ở màn hình đăng nhập.
+  - Khi phiên hết hạn, em cần kiểm tra cách ứng dụng làm mới phiên hoặc yêu cầu đăng nhập lại.
+- Hiểu cách nhóm bảo vệ **thông tin cấu hình**
+  - Các thông tin nhạy cảm như token của Telegram được quản lý trong **Parameter Store**.
+  - Khi chụp ảnh minh chứng, em chỉ cần thể hiện trạng thái cấu hình và che các giá trị nhạy cảm.
+- Biết cách đối chiếu **quyền IAM** khi một chức năng gặp lỗi
+  - Hàm tiếp nhận cần quyền gửi tin vào hàng đợi. Hàm xử lý cần quyền đọc tin và ghi dữ liệu vào bảng tương ứng.
+  - Nếu chưa thấy nhật ký, em cần kiểm tra hàm đã được gọi hay chưa và vai trò thực thi có quyền ghi vào CloudWatch Logs hay không.
+- Xác định được nội dung cần ghi trong **bảng kết quả kiểm thử**
+  - Mỗi trường hợp cần có thao tác, kết quả mong đợi và kết quả thực tế để các thành viên có thể kiểm tra lại.
+  - Khi có lỗi, em ghi thêm thời điểm, thông báo trên giao diện và mã yêu cầu nếu có để tra cứu nhật ký.
+  - Chỉ đánh dấu đạt sau khi đối chiếu kết quả với yêu cầu của từng trường hợp.

@@ -6,29 +6,38 @@ chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-### Week 11 Objectives
+### Week 11 objectives
 
-- Understand how to monitor message normalizer errors in CloudWatch and receive alerts through SNS.
-- Learn how to troubleshoot SSH and connect a Node.js application on EC2 to MySQL on Amazon RDS.
+- Set up alerts to monitor message processing.
+- Prepare checks for delayed, duplicated or missing messages on the Portal.
 
-### Tasks for the Week
+### Tasks for the week
 
-| Day | Task | Planned start | Planned finish | Reference |
+| Day | Task | Start date | Completion date | References |
 | --- | --- | --- | --- | --- |
-| Mon | - Trace the OmniInbox inbound message flow<br> + Webhook and Ingest Lambda<br> + SQS queue and Normalizer Lambda<br>- Identify the log group to inspect on failure | 7 Dec 2026 | 7 Dec 2026 | [AWS Lambda](https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html) |
-| Tue | - Configure the CloudWatch alarm for Normalizer<br> + Metric filter for [NORMALIZER_FAILURE]<br> + Threshold of one or more failures in five minutes<br>- Select the SNS topic for email notifications | 8 Dec 2026 | 8 Dec 2026 | [CloudWatch](https://000008.awsfcaj.com/) |
-| Wed | - Connect a Node.js application to Amazon RDS<br> + Connect to EC2 using MobaXterm<br> + Resolve the missing libatomic.so.1 dependency<br> + Verify the MySQL connection | 9 Dec 2026 | 9 Dec 2026 | [RDS](https://000005.awsfcaj.com/) |
-| Thu | - Compare two EC2 connection issues<br> + Private key permissions on Windows<br> + A security group allowing only the MySQL port<br>- Distinguish SSH authentication from network connectivity | 10 Dec 2026 | 10 Dec 2026 | [Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html) |
-| Fri | - Document EC2 application checks<br> + Node.js listening on port 5000<br> + MySQL endpoint and credentials<br> + Successful RDS connection message | 11 Dec 2026 | 11 Dec 2026 | [Amazon RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToInstance.html) |
+| Mon | - Review message processing with the team<br>&emsp;+ Lambda functions to monitor<br>&emsp;+ Logs for each function<br>&emsp;+ Log retention | 07/12/2026 | 07/12/2026 | [CloudWatch Logs](https://000085.awsfcaj.com/2-cloudwatch-monitor/2-1-cloudwatch-log/) |
+| Tue | - Set up CloudWatch and SNS monitoring<br>&emsp;+ Lambda log groups<br>&emsp;+ Notification topic<br>&emsp;+ Email subscription | 08/12/2026 | 08/12/2026 | [CloudWatch and SNS](https://000085.awsfcaj.com/2-cloudwatch-monitor/2-3-cloudwatch-alarm/) |
+| Wed | - Review how to detect Normalizer failures<br>&emsp;+ Error log entry<br>&emsp;+ Filter pattern and error count<br>&emsp;+ Alarm condition | 09/12/2026 | 09/12/2026 | [CloudWatch Metric Filter](https://000008.awsfcaj.com/4-cloud-watch-logs/4.3-metric-filter/) |
+| Thu | - Review failed message handling<br>&emsp;+ SQS retries<br>&emsp;+ Conditions for moving messages to the DLQ<br>&emsp;+ Queue metrics to watch | 10/12/2026 | 10/12/2026 | [Amazon SQS – DLQ](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html) |
+| Fri | - Prepare test cases with the team<br>&emsp;+ Send and receive messages<br>&emsp;+ Resend the same message<br>&emsp;+ Reload a conversation after a disconnection | 11/12/2026 | 11/12/2026 | [WebSocket chat](https://docs.aws.amazon.com/apigateway/latest/developerguide/websocket-api-chat-app.html) |
 
-### Week 11 Results
+### Week 11 outcomes
 
-- Traced incoming **OmniInbox** messages from the webhook through SQS to the normalizer Lambda.
-- Configured an **Amazon CloudWatch** alarm in the Sydney Region (`ap-southeast-2`).
-  - Created a metric filter for `[NORMALIZER_FAILURE]` in the normalizer logs.
-  - Set the threshold for `NormalizerFailures` to **at least one error in five minutes** and selected Amazon SNS for notifications.
-  - The initial alarm state was `Insufficient data`. The email verification appears in [week 12](../1.12-week12/).
-- Completed the application connectivity steps of the **EC2 and RDS** lab.
-  - Found that the EC2 security group only allowed MySQL traffic. After correcting the rule, I signed in over SSH using MobaXterm.
-  - Checked the endpoint and MySQL login and resolved the missing `libatomic.so.1` dependency at Node.js startup.
-  - The application **listened on port 5000** and **connected successfully to MySQL on RDS**.
+- Mapped each step to the relevant **log groups**
+  - When a message fails to enter the system, I check the webhook ingestion logs.
+  - When a queued message is missing from history, I check the **Normalizer** logs.
+  - When a customer has not received a reply, I check outbound processing.
+- Set up **Amazon SNS** email notifications
+  - Created a topic for CloudWatch notifications and subscribed an email address.
+  - Learned to check subscription status before testing an alert.
+- Configured **CloudWatch** alerts for processing failures
+  - The Normalizer can handle an exception and log it internally. The Lambda **Errors** metric alone may miss such failures.
+  - I used a **metric filter** to count entries containing `[NORMALIZER_FAILURE]` and configured an alarm on that count.
+  - When the count meets the threshold, CloudWatch changes the alarm state and sends a notification through SNS.
+- Distinguished two situations that need **separate monitoring**
+  - A single processing failure may be resolved on the next attempt.
+  - A message in the **DLQ** needs investigation before retrying. The relevant metric is the number of visible messages in that queue.
+- Agreed on checks for **conversation testing**
+  - The content, channel and conversation should match the original message.
+  - Resending the same request should produce only one visible message.
+  - After a reload, message history should remain complete and in order.

@@ -6,17 +6,33 @@ chapter: false
 ---
 
 # Báo cáo thực tập
+### Thông tin sinh viên:
+&emsp; **Họ và tên:** Dương Trung Nam
 
-**Họ và tên** &emsp; Dương Trung Nam
+&emsp; **Số điện thoại:** 0899337791
 
-**Trường** &emsp; Trường Đại học Sư phạm Kỹ thuật TP.HCM
+&emsp; **Email:** vn.namdt@gmail.com
 
-**Thời gian thực tập** &emsp; 01/10/2026 – 01/01/2027
+&emsp; **Trường:** Đại học Công nghệ Kỹ thuật TP.HCM
 
-### [Nhật ký công việc](1-worklog/)
+&emsp; **Ngành:** Công nghệ thông tin
 
-[12 tuần thực tập](1-worklog/) · [Giám sát OmniInbox](1-worklog/1.11-week11/) · [Kết quả kiểm thử](1-worklog/1.12-week12/)
+&emsp; **Lớp:** UTE-SS4
 
-### [Bản đề xuất OmniInbox](2-proposal/)
+&emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Việt Nam
 
-Giải pháp quản lý hội thoại đa kênh, kiến trúc AWS và chi phí dự kiến của nhóm.
+&emsp; **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey
+
+&emsp; **Thời gian thực tập:** Từ ngày 01/10/2026 đến ngày 01/01/2027
+
+<img src="/images/duong-trung-nam.jpg" alt="Dương Trung Nam" width="500" style="max-width: 100%; height: auto;">
+
+### Nội dung báo cáo
+
+1.  [Worklog](1-Worklog/)
+2.  [Proposal](2-Proposal/)
+3.  [Các bài blog đã đăng](3-BlogsPosted/)
+4.  [Các sự kiện đã tham gia](4-EventParticipated/)
+5.  [Workshop](5-Workshop/)
+6.  [Tự đánh giá](6-Self-evaluation/)
+7.  [Chia sẻ, đóng góp ý kiến](7-Feedback/)

@@ -2,7 +2,7 @@
 
 [Tiếng Việt](https://trungnam05.github.io/fcaj-workshop-report/vi/) · [English](https://trungnam05.github.io/fcaj-workshop-report/)
 
-Nhật ký thực tập 12 tuần của Dương Trung Nam. Nội dung hai ngôn ngữ nằm trong thư mục [content/1-Worklog](content/1-Worklog/).
+Báo cáo thực tập First Cloud AI Journey của Dương Trung Nam gồm nhật ký 12 tuần, đề xuất dự án OmniInbox, các bài blog, sự kiện, hướng dẫn thực hành, tự đánh giá và góp ý. Hai bản tiếng Việt và tiếng Anh nằm trong thư mục [content](content/).
 
 ## Xem trên máy
 

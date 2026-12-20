@@ -6,29 +6,48 @@ chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-### Week 2 Objectives
+### Week 2 objectives
 
-- Get familiar with the main components of AWS Identity and Access Management (IAM).
-- Learn how to launch an EC2 instance and use an IAM role to grant permissions to an application running on it.
+- Understand the benefits of cloud computing and how to monitor AWS costs.
+- Learn how to grant access and launch an EC2 instance.
 
-### Tasks for the Week
+### Tasks for the week
 
-| Day | Task | Planned start | Planned finish | Reference |
+| Day | Task | Start date | Completion date | References |
 | --- | --- | --- | --- | --- |
-| Mon | - Explore AWS Identity and Access Management (IAM)<br> + IAM users and user groups<br> + Permissions inherited from a group | 5 Oct 2026 | 5 Oct 2026 | [AWS IAM](https://000002.awsfcaj.com/) |
-| Tue | - Read a sample IAM policy<br> + Effect, Action and Resource<br> + Scope of Allow and Deny<br>- Identify permitted actions for each resource | 6 Oct 2026 | 6 Oct 2026 | [AWS IAM](https://000002.awsfcaj.com/) |
-| Wed | - Explore Amazon EC2<br> + Amazon Machine Image (AMI)<br> + Instance Type<br> + Key pairs and security groups | 7 Oct 2026 | 7 Oct 2026 | [Amazon EC2](https://000004.awsfcaj.com/) |
-| Thu | - Study IAM roles for EC2<br> + Application permissions for S3<br> + Temporary credentials<br>- Trace how an application reads an S3 object | 8 Oct 2026 | 8 Oct 2026 | [IAM Role for EC2](https://000048.awsfcaj.com/) |
-| Fri | - Compare two ways to host a website<br> + HTML, CSS and JavaScript files on S3<br> + Server-side request processing on EC2 | 9 Oct 2026 | 9 Oct 2026 | [Amazon S3](https://000057.awsfcaj.com/) |
+| Mon | - Study cloud computing<br>&emsp;+ Six advantages of cloud computing<br>&emsp;+ The AWS shared responsibility model | 05/10/2026 | 05/10/2026 | [Cloud Computing](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html)<br>[Shared Responsibility](https://aws.amazon.com/compliance/shared-responsibility-model/) |
+| Tue | - Explore AWS cost management tools<br>&emsp;+ AWS Billing and Cost Management<br>&emsp;+ AWS Cost Explorer<br>&emsp;+ AWS Budgets<br>- Learn how to set up email alerts for spending | 06/10/2026 | 06/10/2026 | [AWS Budgets](https://000007.awsfcaj.com/) |
+| Wed | - Explore AWS IAM<br>&emsp;+ IAM users<br>&emsp;+ IAM groups<br>&emsp;+ IAM roles<br>&emsp;+ IAM policies<br>- Study the principle of least privilege | 07/10/2026 | 07/10/2026 | [AWS IAM](https://000002.awsfcaj.com/) |
+| Thu | - Explore Amazon EC2<br>&emsp;+ Amazon Machine Images (AMIs)<br>&emsp;+ Instance types<br>&emsp;+ Pricing options | 08/10/2026 | 08/10/2026 | [Amazon EC2](https://000004.awsfcaj.com/) |
+| Fri | - Review how to launch and manage EC2 instances<br>&emsp;+ Select a key pair and configure a security group<br>&emsp;+ Connect over SSH<br>&emsp;+ Attach an EBS volume and assign an IAM role<br>- Compare stopping and terminating an instance | 09/10/2026 | 09/10/2026 | [Amazon EC2](https://000004.awsfcaj.com/)<br>[IAM Role for EC2](https://000048.awsfcaj.com/) |
 
-### Week 2 Results
+### Week 2 outcomes
 
-- Distinguished the main **AWS IAM** components in the group permissions example.
-  - A **user** represents an identity in an AWS account.
-  - A **group** collects users who need the same permissions.
-  - A **policy** specifies which actions are allowed or denied on a resource.
-  - A **role** lets an application obtain temporary credentials to call AWS services.
-- Identified the main choices when launching an **EC2 instance**.
-  - The AMI supplies the initial operating system and software. The instance type determines CPU and memory capacity.
-  - A key pair supports SSH authentication. A security group controls inbound and outbound traffic.
-- Explained how an EC2 application reads an **S3** object using permissions from its instance role.
+- Understood **six advantages of cloud computing**
+  - Pay for usage instead of investing upfront in hardware.
+  - Benefit from economies of scale.
+  - Reduce the need to predict capacity in advance.
+  - Deploy faster and adapt to changes.
+  - Spend less time running data centers.
+  - Deploy applications worldwide more easily.
+- Understood the **AWS shared responsibility model**
+  - AWS protects the physical infrastructure, hardware and virtualization layer.
+  - Customers manage their data, access permissions and resource security settings.
+- Distinguished the roles of AWS cost management tools
+  - **Billing and Cost Management** shows invoices and the remaining AWS credit balance.
+  - **Cost Explorer** breaks down spending by service and time period.
+  - **AWS Budgets** can send email alerts when actual or forecast spending exceeds a threshold.
+- Learned how **AWS IAM** manages access
+  - An **IAM user** is an identity in an AWS account.
+  - An **IAM group** brings together users who need the same permissions.
+  - An **IAM role** lets a user or service obtain temporary access.
+  - An **IAM policy** allows or denies actions on resources.
+  - **Least privilege** means granting only the permissions required for a task.
+- Identified the main settings for launching an **Amazon EC2** instance
+  - The **AMI** defines the initial operating system and software.
+  - The **instance type** determines CPU, memory and networking capacity.
+  - A **key pair** authenticates SSH connections.
+  - A **security group** controls inbound and outbound traffic.
+  - An **EBS volume** provides storage for an EC2 instance.
+- Compared **On-Demand, Reserved Instances, Savings Plans and Spot Instances** and identified when each pricing option makes sense.
+- Understood the difference between **Stop and Terminate**. EBS storage charges can continue after an instance stops, so I need to check for unused resources after each lab.
